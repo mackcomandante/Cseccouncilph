@@ -1,5 +1,11 @@
 # CODING AGENTS: READ THIS FIRST
 
+> **This bundle has been implemented.** See [IMPLEMENTATION.md](IMPLEMENTATION.md)
+> for the built deck (`dist/deck/`) and app (`dist/app/`), how to rebuild them
+> from the prototypes below, and what was deliberately left out. The files in
+> `project/` remain the source of truth for the design — edit them and re-run
+> `npm run build` rather than editing `dist/` by hand.
+
 This is a **handoff bundle** from Claude Design (claude.ai/design).
 
 A user mocked up designs in HTML/CSS/JS using an AI design tool, then exported this bundle so a coding agent can implement the designs for real.

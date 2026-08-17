@@ -1,0 +1,14 @@
+{
+  "name": "cscp-membership-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cyber Security Council of the Philippines — membership platform deck and app, built from the Claude Design handoff",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:deck && npm run build:app && npm run verify",
+    "build:deck": "node build/build-deck.mjs",
+    "build:app": "node build/build-app.mjs",
+    "verify": "node build/verify.mjs",
+    "serve": "python3 -m http.server 8080 --directory dist"
+  }
+}
