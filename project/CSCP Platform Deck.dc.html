@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="stylesheet" href="ds-styles.css">
+<style>body{margin:0}</style>
+</helmet>
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+<section data-label="Cover" data-speaker-notes="Cyber Security Council of the Philippines — membership platform, UI mockups." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column;justify-content:center;padding:0 140px">
+  <div style="font:400 13px var(--font-body);letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent)">Membership platform — UI mockups</div>
+  <h1 style="font-size:74px;margin:22px 0 0;max-width:1400px;letter-spacing:-.02em;color:var(--color-text)">CYBER SECURITY COUNCIL<br>OF THE PHILIPPINES</h1>
+  <div style="font:400 18px/1.7 var(--font-body);opacity:.7;margin-top:26px;max-width:900px;color:var(--color-text)">Desktop web, 1280px canvas. Modernist design system — flat, near-mono red on white, Archivo throughout. Eleven core screens plus four directional variations. All names, figures and board members are placeholders.</div>
+</section>
+
+<section data-label="1a Dashboard" data-speaker-notes="Member dashboard: membership standing first, then a digest of events, learning and messages." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1a</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Member dashboard</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:840px;flex:none;transform:scale(1.05);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:840px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="dashboard" hint-size="212px,840px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">Dashboard</div>
+            <label style="margin-left:auto;display:flex;align-items:center;gap:7px;width:280px;background:var(--color-surface);border:1px solid var(--color-divider);padding:0 9px;height:32px">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="opacity:.55"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+              <span style="font-size:12px;opacity:.5">Search members, courses, threads</span>
+            </label>
+            <div style="width:30px;height:30px;background:var(--color-neutral-900);color:var(--color-bg);font:800 11px var(--font-heading);display:grid;place-items:center">MC</div>
+          </div>
+          <div style="padding:22px 22px 18px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:400 10px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">Good morning</div>
+            <h2 style="margin:8px 0 0;font-size:29px">Miguel Cruz</h2>
+            <div style="font:400 12.5px var(--font-body);opacity:.65;margin-top:5px">Senior Threat Analyst, Aurora Health Network · Member since 2022 · NCR Chapter</div>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);border-bottom:2px solid var(--color-divider)">
+            <div style="padding:16px 20px;border-right:1px solid var(--color-divider)"><div style="font:800 30px/1 var(--font-heading)">18<span style="font-size:15px;opacity:.5">/24</span></div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">CPE credits, 2026</div><div style="height:3px;background:var(--color-neutral-300);margin-top:9px"><div style="width:75%;height:100%;background:var(--color-accent)"></div></div></div>
+            <div style="padding:16px 20px;border-right:1px solid var(--color-divider)"><div style="font:800 30px/1 var(--font-heading);color:var(--color-accent-700)">84</div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Days to renewal</div><div class="btn btn-ghost" style="padding-left:0;margin-top:5px">Renew now</div></div>
+            <div style="padding:16px 20px;border-right:1px solid var(--color-divider)"><div style="font:800 30px/1 var(--font-heading)">312</div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Forum karma</div><div style="font:400 11px var(--font-body);opacity:.55;margin-top:7px">Top 8% in c/threat-intel</div></div>
+            <div style="padding:16px 20px"><div style="font:800 30px/1 var(--font-heading)">3</div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Events registered</div><div style="font:400 11px var(--font-body);opacity:.55;margin-top:7px">Next in 13 days</div></div>
+          </div>
+          <div style="flex:1;display:grid;grid-template-columns:1.45fr 1fr;min-height:0">
+            <div style="border-right:2px solid var(--color-divider);padding:20px 22px;overflow:hidden">
+              <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:13px"><h6 style="margin:0">Upcoming events</h6><span style="font:400 11px var(--font-body);margin-left:auto">All events →</span></div>
+              <div style="display:flex;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--color-divider)">
+                <div style="width:58px;flex:none"><div style="font:800 25px/1 var(--font-heading)">14</div><div style="font:600 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:3px">OCT</div></div>
+                <div style="flex:1"><div style="font:800 15.5px/1.2 var(--font-heading)">National Cyber Resilience Summit 2026</div><div style="font:400 11.5px var(--font-body);opacity:.65;margin-top:4px">SMX Convention Center, Pasay · 2 days · 8 CPE</div><div style="display:flex;gap:5px;margin-top:7px"><span class="tag tag-accent">REGISTERED</span><span class="tag tag-neutral">FLAGSHIP</span></div></div>
+              </div>
+              <div style="display:flex;gap:16px;padding:13px 0;border-bottom:1px solid var(--color-divider)">
+                <div style="width:58px;flex:none"><div style="font:800 25px/1 var(--font-heading)">29</div><div style="font:600 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:3px">AUG</div></div>
+                <div style="flex:1"><div style="font:800 15.5px/1.2 var(--font-heading)">Tabletop Exercise: Ransomware in a Regional Bank</div><div style="font:400 11.5px var(--font-body);opacity:.65;margin-top:4px">Online workshop · 3 hours · 41 seats left</div></div>
+                <button class="btn btn-secondary">Register</button>
+              </div>
+              <div style="display:flex;gap:16px;padding:13px 0">
+                <div style="width:58px;flex:none"><div style="font:800 25px/1 var(--font-heading)">12</div><div style="font:600 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:3px">SEP</div></div>
+                <div style="flex:1"><div style="font:800 15.5px/1.2 var(--font-heading)">Cebu Chapter SOC Night</div><div style="font:400 11.5px var(--font-body);opacity:.65;margin-top:4px">Cebu Chapter · Informal · Open to Associates</div></div>
+              </div>
+              <div class="hr"></div>
+              <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:13px"><h6 style="margin:0">Continue learning</h6><span style="font:400 11px var(--font-body);margin-left:auto">Catalog →</span></div>
+              <div style="border:1px solid var(--color-divider);padding:13px;display:flex;gap:14px;align-items:center">
+                <div class="grayscale" style="width:110px;height:66px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+                <div style="flex:1;min-width:0">
+                  <div style="font:800 14px var(--font-heading)">Incident Response Fundamentals</div>
+                  <div style="font:400 11px var(--font-body);opacity:.6;margin:4px 0 8px">Module 3 of 6 — Containment strategy · 4 CPE on completion</div>
+                  <div style="height:4px;background:var(--color-neutral-300)"><div style="width:48%;height:100%;background:var(--color-accent)"></div></div>
+                </div>
+                <div class="btn btn-primary">Resume</div>
+              </div>
+            </div>
+            <div style="padding:20px 22px;overflow:hidden">
+              <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:12px"><h6 style="margin:0">Announcements</h6><span style="font:400 11px var(--font-body);margin-left:auto">All →</span></div>
+              <div style="border-left:2px solid var(--color-accent);padding:1px 0 1px 12px;margin-bottom:13px">
+                <div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent)">Official · 14 Aug</div>
+                <div style="font:800 13.5px/1.3 var(--font-heading);margin-top:4px">2026 accreditation cycle opens 1 September</div>
+                <div style="font:400 11.5px/1.5 var(--font-body);opacity:.65;margin-top:3px">Fellows must file two endorsements before 15 October.</div>
+              </div>
+              <div style="border-left:2px solid var(--color-divider);padding:1px 0 1px 12px;margin-bottom:13px">
+                <div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.55">Advisory · 12 Aug</div>
+                <div style="font:800 13.5px/1.3 var(--font-heading);margin-top:4px">Exploitation of unpatched VPN appliances in the financial sector</div>
+              </div>
+              <div class="hr"></div>
+              <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:12px"><h6 style="margin:0">Active in Messages</h6><span style="font:400 11px var(--font-body);margin-left:auto">Feed →</span></div>
+              <div style="display:block;border-bottom:1px solid var(--color-divider);padding-bottom:9px;margin-bottom:9px">
+                <div style="font:600 11px var(--font-body);color:var(--color-accent-700)">c/incidents-ph</div>
+                <div style="font:600 12.5px/1.4 var(--font-heading);margin-top:3px">Phishing wave impersonating a government payroll portal</div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:3px">▲ 214 · 41 comments · 2h</div>
+              </div>
+              <div style="border-bottom:1px solid var(--color-divider);padding-bottom:9px;margin-bottom:9px">
+                <div style="font:600 11px var(--font-body);color:var(--color-accent-700)">c/govrisk</div>
+                <div style="font:600 12.5px/1.4 var(--font-heading);margin-top:3px">NPC circular 2026-02: what changes for breach notification</div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:3px">▲ 96 · 18 comments · 5h</div>
+              </div>
+              <div>
+                <div style="font:600 11px var(--font-body);color:var(--color-accent-700)">c/careers</div>
+                <div style="font:600 12.5px/1.4 var(--font-heading);margin-top:3px">Salary bands for SOC L2 in Metro Manila, mid-2026</div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:3px">▲ 74 · 62 comments · 8h</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1b Directory" data-speaker-notes="Members directory, card grid with facets on the left; a corporate member reads as one entity." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1b</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Members directory — card grid</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:840px;flex:none;transform:scale(1.05);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:840px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="directory" hint-size="212px,840px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">Members Directory</div>
+            <span style="font:400 11px var(--font-body);opacity:.55">4,218 in good standing</span>
+            <div class="seg" style="margin-left:auto"><label class="seg-opt"><input type="radio" name="v1b" checked>Cards</label><label class="seg-opt"><input type="radio" name="v1b">Table</label><label class="seg-opt"><input type="radio" name="v1b">Map</label></div>
+            <div style="width:30px;height:30px;background:var(--color-neutral-900);color:var(--color-bg);font:800 11px var(--font-heading);display:grid;place-items:center">MC</div>
+          </div>
+          <div style="flex:1;display:flex;min-height:0">
+            <div style="width:214px;flex:none;border-right:2px solid var(--color-divider);padding:16px 18px;overflow:hidden">
+              <label style="display:flex;align-items:center;gap:7px;background:var(--color-surface);border:1px solid var(--color-divider);padding:0 9px;height:32px;margin-bottom:16px">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="opacity:.55"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+                <span style="font-size:12px;opacity:.5">Name or org</span>
+              </label>
+              <h6 style="margin:0 0 8px">Chapter</h6>
+              <div style="font:400 12.5px/2 var(--font-body)"><div style="display:flex"><span style="color:var(--color-accent-700);font-weight:600">NCR — Metro Manila</span><span style="margin-left:auto;opacity:.5">2,104</span></div><div style="display:flex"><span>Central Luzon</span><span style="margin-left:auto;opacity:.5">418</span></div><div style="display:flex"><span>Cebu</span><span style="margin-left:auto;opacity:.5">602</span></div><div style="display:flex"><span>Davao</span><span style="margin-left:auto;opacity:.5">371</span></div><div style="display:flex"><span>Iloilo</span><span style="margin-left:auto;opacity:.5">188</span></div></div>
+              <div class="hr" style="margin:14px 0"></div>
+              <h6 style="margin:0 0 8px">Membership tier</h6>
+              <div style="font:400 12.5px/2 var(--font-body)"><div style="display:flex"><span>Associate</span><span style="margin-left:auto;opacity:.5">1,905</span></div><div style="display:flex"><span>Professional</span><span style="margin-left:auto;opacity:.5">1,701</span></div><div style="display:flex"><span style="color:var(--color-accent-700);font-weight:600">Fellow</span><span style="margin-left:auto;opacity:.5">216</span></div><div style="display:flex"><span>Corporate seat</span><span style="margin-left:auto;opacity:.5">396</span></div></div>
+              <div class="hr" style="margin:14px 0"></div>
+              <h6 style="margin:0 0 8px">Sector</h6>
+              <div style="font:400 12.5px/2 var(--font-body)"><div>Banking &amp; finance</div><div>Government</div><div>Telecommunications</div><div>Healthcare</div><div>Energy &amp; utilities</div><div>Academe</div></div>
+              <div class="hr" style="margin:14px 0"></div>
+              <h6 style="margin:0 0 8px">Credential</h6>
+              <div style="display:flex;flex-wrap:wrap;gap:4px"><span class="tag tag-neutral">CISSP</span><span class="tag tag-neutral">CISM</span><span class="tag tag-neutral">CISA</span><span class="tag tag-neutral">GICSP</span><span class="tag tag-neutral">CIPP/A</span></div>
+            </div>
+            <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+              <div style="display:flex;align-items:center;gap:8px;padding:10px 20px;border-bottom:1px solid var(--color-divider)">
+                <span class="tag tag-accent">NCR ✕</span><span class="tag tag-accent">FELLOW ✕</span>
+                <div class="btn btn-ghost">Clear</div>
+                <span style="margin-left:auto;font:400 11px var(--font-body);opacity:.55">Sorted by: Chapter role, then surname</span>
+              </div>
+              <div style="flex:1;overflow:hidden;padding:18px 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-content:start">
+                <div style="border:1px solid var(--color-divider);padding:14px;display:flex;flex-direction:column;gap:10px">
+                  <div style="display:flex;gap:12px;align-items:flex-start">
+                    <div class="grayscale" style="width:52px;height:52px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+                    <div style="min-width:0"><div style="font:800 14px/1.2 var(--font-heading)">Ma. Teresa Villanueva</div><div style="font:400 11px/1.4 var(--font-body);opacity:.65;margin-top:3px">Chief Information Security Officer<br>National Development Bank</div></div>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px"><span class="tag tag-accent">FELLOW</span><span class="tag tag-outline">BOARD</span><span class="tag tag-neutral">CISSP</span></div>
+                  <div style="font:400 10.5px var(--font-body);opacity:.5;border-top:1px solid var(--color-divider);padding-top:8px;margin-top:auto">NCR · Member since 2018</div>
+                </div>
+                <div style="border:1px solid var(--color-divider);padding:14px;display:flex;flex-direction:column;gap:10px">
+                  <div style="display:flex;gap:12px;align-items:flex-start">
+                    <div class="grayscale" style="width:52px;height:52px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+                    <div style="min-width:0"><div style="font:800 14px/1.2 var(--font-heading)">Rodel Ang</div><div style="font:400 11px/1.4 var(--font-body);opacity:.65;margin-top:3px">Head of Security Operations<br>Kalayaan Telecom</div></div>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px"><span class="tag tag-accent">FELLOW</span><span class="tag tag-neutral">GCIH</span><span class="tag tag-neutral">CISSP</span></div>
+                  <div style="font:400 10.5px var(--font-body);opacity:.5;border-top:1px solid var(--color-divider);padding-top:8px;margin-top:auto">NCR · Member since 2019</div>
+                </div>
+                <div style="border:1px solid var(--color-divider);padding:14px;display:flex;flex-direction:column;gap:10px">
+                  <div style="display:flex;gap:12px;align-items:flex-start">
+                    <div class="grayscale" style="width:52px;height:52px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+                    <div style="min-width:0"><div style="font:800 14px/1.2 var(--font-heading)">Joanna Reyes</div><div style="font:400 11px/1.4 var(--font-body);opacity:.65;margin-top:3px">Director, Cybersecurity Bureau<br>Dept. of ICT</div></div>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px"><span class="tag tag-accent">FELLOW</span><span class="tag tag-outline">GOV</span><span class="tag tag-neutral">CISA</span></div>
+                  <div style="font:400 10.5px var(--font-body);opacity:.5;border-top:1px solid var(--color-divider);padding-top:8px;margin-top:auto">NCR · Member since 2017</div>
+                </div>
+                <div style="border:1px solid var(--color-divider);padding:14px;display:flex;flex-direction:column;gap:10px">
+                  <div style="display:flex;gap:12px;align-items:flex-start">
+                    <div class="grayscale" style="width:52px;height:52px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+                    <div style="min-width:0"><div style="font:800 14px/1.2 var(--font-heading)">Katrina Bautista</div><div style="font:400 11px/1.4 var(--font-body);opacity:.65;margin-top:3px">DPO &amp; Head of Risk<br>Isla Fintech Holdings</div></div>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px"><span class="tag tag-accent">FELLOW</span><span class="tag tag-neutral">CIPP/A</span></div>
+                  <div style="font:400 10.5px var(--font-body);opacity:.5;border-top:1px solid var(--color-divider);padding-top:8px;margin-top:auto">NCR · Member since 2020</div>
+                </div>
+                <div style="border:2px solid var(--color-text);padding:14px;display:flex;flex-direction:column;gap:10px">
+                  <div style="font:400 9.5px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">Corporate member</div>
+                  <div style="font:800 15px/1.2 var(--font-heading)">Kalayaan Telecom</div>
+                  <div style="font:400 11px/1.5 var(--font-body);opacity:.65">24 of 30 seats assigned · Telecommunications · Corporate member since 2019</div>
+                  <div style="display:flex;gap:4px">
+                    <div style="width:26px;height:26px;background:var(--color-neutral-800);color:var(--color-bg);font:800 9px var(--font-heading);display:grid;place-items:center">RA</div>
+                    <div style="width:26px;height:26px;background:var(--color-neutral-700);color:var(--color-bg);font:800 9px var(--font-heading);display:grid;place-items:center">JD</div>
+                    <div style="width:26px;height:26px;background:var(--color-neutral-600);color:var(--color-bg);font:800 9px var(--font-heading);display:grid;place-items:center">LM</div>
+                    <div style="width:26px;height:26px;border:1px solid var(--color-divider);font:600 9px var(--font-heading);display:grid;place-items:center">+21</div>
+                  </div>
+                  <div style="font:400 10.5px var(--font-body);opacity:.5;border-top:1px solid var(--color-divider);padding-top:8px;margin-top:auto">View organisation profile →</div>
+                </div>
+                <div style="border:1px solid var(--color-divider);padding:14px;display:flex;flex-direction:column;gap:10px">
+                  <div style="display:flex;gap:12px;align-items:flex-start">
+                    <div class="grayscale" style="width:52px;height:52px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+                    <div style="min-width:0"><div style="font:800 14px/1.2 var(--font-heading)">Arlene Pascual</div><div style="font:400 11px/1.4 var(--font-body);opacity:.65;margin-top:3px">IT Audit Manager<br>Bureau of Internal Revenue</div></div>
+                  </div>
+                  <div style="display:flex;flex-wrap:wrap;gap:4px"><span class="tag tag-neutral">PROFESSIONAL</span><span class="tag tag-neutral">CISA</span></div>
+                  <div style="font:400 10.5px var(--font-body);opacity:.5;border-top:1px solid var(--color-divider);padding-top:8px;margin-top:auto">NCR · Member since 2021</div>
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;padding:11px 20px;border-top:2px solid var(--color-divider);font:400 11.5px var(--font-body)">
+                <span style="opacity:.6">Showing 1–6 of 216</span>
+                <div style="margin-left:auto;display:flex;gap:6px"><button class="btn btn-secondary">Previous</button><button class="btn btn-secondary">Next</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1c Profile" data-speaker-notes="Member profile combines institutional standing with community/forum activity on one page." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1c</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Member profile</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:840px;flex:none;transform:scale(1.05);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:840px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="profile" hint-size="212px,840px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <span style="font:400 11.5px var(--font-body)">← Directory</span>
+            <div style="font:800 15px var(--font-heading)">Member Profile</div>
+            <button class="btn btn-secondary" style="margin-left:auto">Edit profile</button>
+            <button class="btn btn-primary">Message</button>
+          </div>
+          <div style="display:flex;gap:22px;padding:24px 22px;border-bottom:2px solid var(--color-divider)">
+            <div class="grayscale" style="width:132px;height:160px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px);display:grid;place-items:center"><span style="font:400 9px ui-monospace,Menlo,monospace;letter-spacing:.08em;background:var(--color-bg);padding:3px 6px">PORTRAIT</span></div>
+            <div style="flex:1;min-width:0">
+              <div style="font:400 10px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">Professional member · In good standing</div>
+              <h2 style="margin:8px 0 0;font-size:31px">Miguel Cruz, CISSP</h2>
+              <div style="font:400 13px/1.6 var(--font-body);opacity:.7;margin-top:6px">Senior Threat Analyst, Aurora Health Network<br>NCR — Metro Manila Chapter · Member since March 2022</div>
+              <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:12px"><span class="tag tag-accent">PROFESSIONAL</span><span class="tag tag-neutral">GCTI</span><span class="tag tag-neutral">CISSP</span><span class="tag tag-outline">SUMMIT SPEAKER 2025</span><span class="tag tag-outline">MENTOR</span></div>
+            </div>
+            <div style="width:250px;flex:none;border-left:1px solid var(--color-divider);padding-left:20px">
+              <h6 style="margin:0 0 10px">Standing</h6>
+              <div style="font:400 12px/1.9 var(--font-body)"><div style="display:flex"><span style="opacity:.6">Tier</span><span style="margin-left:auto;font-weight:600">Professional</span></div><div style="display:flex"><span style="opacity:.6">Dues paid through</span><span style="margin-left:auto;font-weight:600">08 Nov 2026</span></div><div style="display:flex"><span style="opacity:.6">CPE credits</span><span style="margin-left:auto;font-weight:600">18 / 24</span></div><div style="display:flex"><span style="opacity:.6">Endorsements</span><span style="margin-left:auto;font-weight:600">4</span></div></div>
+              <button class="btn btn-primary btn-block">Renew membership</button>
+              <button class="btn btn-secondary btn-block">Apply for Fellow status</button>
+            </div>
+          </div>
+          <div style="display:flex;gap:0;padding:0 22px;border-bottom:2px solid var(--color-divider)">
+            <span style="padding:10px 14px 9px;font:800 12px var(--font-heading);background:var(--color-accent);color:var(--color-bg)">OVERVIEW</span>
+            <span style="padding:10px 14px 9px;font:600 12px var(--font-heading)">LEARNING RECORD</span>
+            <span style="padding:10px 14px 9px;font:600 12px var(--font-heading)">FORUM ACTIVITY</span>
+            <span style="padding:10px 14px 9px;font:600 12px var(--font-heading)">EVENTS</span>
+            <span style="padding:10px 14px 9px;font:600 12px var(--font-heading)">ENDORSEMENTS</span>
+          </div>
+          <div style="flex:1;display:grid;grid-template-columns:1.5fr 1fr;min-height:0">
+            <div style="border-right:2px solid var(--color-divider);padding:20px 22px;overflow:hidden">
+              <h6 style="margin:0 0 10px">Biography</h6>
+              <p style="font:400 13px/1.7 var(--font-body);max-width:560px">Twelve years in detection engineering and threat intelligence, most of it in healthcare and payments. Currently builds the hunting programme at Aurora Health Network and co-maintains the Council's public Sigma ruleset for locally observed phishing kits. Volunteers as a mentor in the Associate pathway.</p>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 10px">Areas of expertise</h6>
+              <div style="display:flex;flex-wrap:wrap;gap:5px"><span class="tag tag-neutral">Threat hunting</span><span class="tag tag-neutral">Detection engineering</span><span class="tag tag-neutral">Incident response</span><span class="tag tag-neutral">Healthcare security</span><span class="tag tag-neutral">Sigma / YARA</span><span class="tag tag-neutral">Purple teaming</span></div>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 10px">Council contributions</h6>
+              <div style="font:400 12.5px/1.7 var(--font-body)">
+                <div style="display:flex;gap:12px;padding-bottom:8px;border-bottom:1px solid var(--color-divider)"><span style="width:52px;flex:none;opacity:.55">2025</span><span>Speaker — “Hunting commodity phishing kits” · National Cyber Resilience Summit</span></div>
+                <div style="display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--color-divider)"><span style="width:52px;flex:none;opacity:.55">2025</span><span>Co-author — Council advisory 2025-09 on payroll-portal impersonation</span></div>
+                <div style="display:flex;gap:12px;padding-top:8px"><span style="width:52px;flex:none;opacity:.55">2024</span><span>Mentor — Associate pathway, NCR Chapter (6 mentees)</span></div>
+              </div>
+            </div>
+            <div style="padding:20px 22px;overflow:hidden">
+              <h6 style="margin:0 0 10px">CPE progress, 2026</h6>
+              <div style="font:800 26px/1 var(--font-heading)">18<span style="font-size:14px;opacity:.5"> of 24 credits</span></div>
+              <div style="height:5px;background:var(--color-neutral-300);margin:10px 0 6px"><div style="width:75%;height:100%;background:var(--color-accent)"></div></div>
+              <div style="font:400 11px var(--font-body);opacity:.6">6 credits needed before 31 December</div>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 10px">Certificates</h6>
+              <div style="font:400 12px/1.6 var(--font-body)">
+                <div style="display:flex;gap:8px;align-items:baseline;padding-bottom:8px;border-bottom:1px solid var(--color-divider)"><span style="flex:1">Threat Hunting with Sigma</span><span class="tag tag-neutral">4 CPE</span></div>
+                <div style="display:flex;gap:8px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--color-divider)"><span style="flex:1">Data Privacy Act for Security Teams</span><span class="tag tag-neutral">6 CPE</span></div>
+                <div style="display:flex;gap:8px;align-items:baseline;padding-top:8px"><span style="flex:1">Summit 2025 attendance</span><span class="tag tag-neutral">8 CPE</span></div>
+              </div>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 10px">Forum standing</h6>
+              <div style="display:flex;gap:22px"><div><div style="font:800 22px/1 var(--font-heading)">312</div><div style="font:400 9.5px var(--font-body);letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-top:4px">Karma</div></div><div><div style="font:800 22px/1 var(--font-heading)">48</div><div style="font:400 9.5px var(--font-body);letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-top:4px">Posts</div></div><div><div style="font:800 22px/1 var(--font-heading)">2</div><div style="font:400 9.5px var(--font-body);letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-top:4px">Moderates</div></div></div>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.6;margin-top:10px">Moderator of c/threat-intel and c/incidents-ph</div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1d Events" data-speaker-notes="Events list: one flagship block, then a dated list stating CPE value and tier access per row." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1d</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Events</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:840px;flex:none;transform:scale(1.05);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:840px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="events" hint-size="212px,840px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">Events</div>
+            <div class="seg" style="margin-left:auto"><label class="seg-opt"><input type="radio" name="e1d" checked>Upcoming</label><label class="seg-opt"><input type="radio" name="e1d">My events</label><label class="seg-opt"><input type="radio" name="e1d">Past</label></div>
+            <button class="btn btn-secondary">Propose an event</button>
+          </div>
+          <div style="display:flex;gap:6px;padding:10px 22px;border-bottom:1px solid var(--color-divider);align-items:center">
+            <span class="tag tag-outline">ALL TYPES</span><span class="tag tag-neutral">SUMMIT</span><span class="tag tag-neutral">WORKSHOP</span><span class="tag tag-neutral">CHAPTER MEETUP</span><span class="tag tag-neutral">BRIEFING</span><span class="tag tag-neutral">CERTIFICATION PREP</span>
+            <span style="margin-left:auto;font:400 11px var(--font-body);opacity:.55">Chapter: All · 24 upcoming</span>
+          </div>
+          <div style="display:flex;border-bottom:2px solid var(--color-divider)">
+            <div class="grayscale" style="width:420px;height:238px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 9px,var(--color-neutral-300) 9px 18px);display:grid;place-items:center"><span style="font:400 10px ui-monospace,Menlo,monospace;letter-spacing:.08em;background:var(--color-bg);padding:4px 8px">SUMMIT KEY VISUAL</span></div>
+            <div style="flex:1;padding:22px 24px;display:flex;flex-direction:column">
+              <div style="font:400 10px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">Flagship · Registration open</div>
+              <h3 style="margin:10px 0 0;font-size:27px;max-width:520px">National Cyber Resilience Summit 2026</h3>
+              <p style="font:400 13px/1.65 var(--font-body);opacity:.72;margin:10px 0 0;max-width:540px">Two days on national critical-infrastructure defence, with the Council's annual state-of-resilience report, four practitioner tracks and the Fellows' assembly.</p>
+              <div style="display:flex;gap:26px;margin-top:auto;font:400 12px var(--font-body)">
+                <div><div style="opacity:.55;font-size:10px;letter-spacing:.1em;text-transform:uppercase">Date</div><div style="font-weight:600;margin-top:3px">14–15 October 2026</div></div>
+                <div><div style="opacity:.55;font-size:10px;letter-spacing:.1em;text-transform:uppercase">Venue</div><div style="font-weight:600;margin-top:3px">SMX Convention Center, Pasay</div></div>
+                <div><div style="opacity:.55;font-size:10px;letter-spacing:.1em;text-transform:uppercase">Credits</div><div style="font-weight:600;margin-top:3px">8 CPE</div></div>
+                <div style="margin-left:auto;display:flex;gap:8px;align-items:flex-end"><div class="btn btn-secondary">Details</div><span class="btn btn-primary">You are registered</span></div>
+              </div>
+            </div>
+          </div>
+          <div style="flex:1;overflow:hidden">
+            <div style="display:flex;gap:20px;padding:16px 22px;border-bottom:1px solid var(--color-divider);align-items:center">
+              <div style="width:62px;flex:none"><div style="font:800 27px/1 var(--font-heading)">29</div><div style="font:600 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:3px">AUG 2026</div></div>
+              <div style="flex:1"><div style="font:800 16.5px/1.2 var(--font-heading)">Tabletop Exercise: Ransomware in a Regional Bank</div><div style="font:400 12px var(--font-body);opacity:.65;margin-top:5px">Online · 13:00–16:00 · Facilitated by the Incident Response Committee</div><div style="display:flex;gap:5px;margin-top:8px"><span class="tag tag-neutral">WORKSHOP</span><span class="tag tag-neutral">3 CPE</span><span class="tag tag-accent">PROFESSIONAL &amp; ABOVE</span></div></div>
+              <div style="text-align:left"><div style="font:400 11px var(--font-body);opacity:.6;margin-bottom:6px">41 of 120 seats left</div><button class="btn btn-primary">Register</button></div>
+            </div>
+            <div style="display:flex;gap:20px;padding:16px 22px;border-bottom:1px solid var(--color-divider);align-items:center">
+              <div style="width:62px;flex:none"><div style="font:800 27px/1 var(--font-heading)">12</div><div style="font:600 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:3px">SEP 2026</div></div>
+              <div style="flex:1"><div style="font:800 16.5px/1.2 var(--font-heading)">Cebu Chapter SOC Night</div><div style="font:400 12px var(--font-body);opacity:.65;margin-top:5px">Cebu IT Park · 18:30 · Informal, bring a detection you are proud of</div><div style="display:flex;gap:5px;margin-top:8px"><span class="tag tag-neutral">CHAPTER MEETUP</span><span class="tag tag-neutral">1 CPE</span><span class="tag tag-neutral">ALL TIERS</span></div></div>
+              <div><div style="font:400 11px var(--font-body);opacity:.6;margin-bottom:6px">Free for members</div><button class="btn btn-secondary">Register</button></div>
+            </div>
+            <div style="display:flex;gap:20px;padding:16px 22px;border-bottom:1px solid var(--color-divider);align-items:center">
+              <div style="width:62px;flex:none"><div style="font:800 27px/1 var(--font-heading)">24</div><div style="font:600 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:3px">SEP 2026</div></div>
+              <div style="flex:1"><div style="font:800 16.5px/1.2 var(--font-heading)">Executive Briefing: Board-Level Reporting on Cyber Risk</div><div style="font:400 12px var(--font-body);opacity:.65;margin-top:5px">Makati · 08:00–10:30 · For CISOs and corporate member representatives</div><div style="display:flex;gap:5px;margin-top:8px"><span class="tag tag-neutral">BRIEFING</span><span class="tag tag-neutral">2 CPE</span><span class="tag tag-accent">FELLOW &amp; CORPORATE</span></div></div>
+              <div><div style="font:400 11px var(--font-body);opacity:.6;margin-bottom:6px">Invitation required</div><button class="btn btn-secondary">Request seat</button></div>
+            </div>
+            <div style="display:flex;gap:20px;padding:16px 22px;align-items:center">
+              <div style="width:62px;flex:none"><div style="font:800 27px/1 var(--font-heading)">03</div><div style="font:600 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:3px">NOV 2026</div></div>
+              <div style="flex:1"><div style="font:800 16.5px/1.2 var(--font-heading)">CISSP Study Cohort — 8-week evening series</div><div style="font:400 12px var(--font-body);opacity:.65;margin-top:5px">Online · Tuesdays 19:00 · Led by NCR Chapter volunteers</div><div style="display:flex;gap:5px;margin-top:8px"><span class="tag tag-neutral">CERTIFICATION PREP</span><span class="tag tag-neutral">12 CPE</span><span class="tag tag-neutral">ALL TIERS</span></div></div>
+              <div><div style="font:400 11px var(--font-body);opacity:.6;margin-bottom:6px">Waitlist open</div><button class="btn btn-secondary">Join waitlist</button></div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1e Event detail" data-speaker-notes="Event detail with a sticky registration panel priced by membership tier." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1e</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Event detail — registration</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:920px;flex:none;transform:scale(0.97);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:920px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="events" hint-size="212px,920px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <span style="font:400 11.5px var(--font-body)">← Events</span>
+            <div style="font:800 15px var(--font-heading)">National Cyber Resilience Summit 2026</div>
+          </div>
+          <div class="grayscale" style="height:200px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 10px,var(--color-neutral-300) 10px 20px);display:grid;place-items:center;border-bottom:2px solid var(--color-divider)"><span style="font:400 10px ui-monospace,Menlo,monospace;letter-spacing:.08em;background:var(--color-bg);padding:4px 8px">SUMMIT HERO — 1066 × 200</span></div>
+          <div style="flex:1;display:grid;grid-template-columns:1fr 320px;min-height:0">
+            <div style="border-right:2px solid var(--color-divider);padding:22px;overflow:hidden">
+              <div style="font:400 10px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">Flagship event · 14–15 October 2026</div>
+              <h2 style="margin:10px 0 0;font-size:30px;max-width:600px">National Cyber Resilience Summit 2026</h2>
+              <p style="font:400 13.5px/1.7 var(--font-body);opacity:.75;margin:12px 0 0;max-width:620px">The Council's annual convening of practitioners, regulators and operators of critical infrastructure. Day one is national posture and policy; day two runs four practitioner tracks and closes with the Fellows' assembly and the state-of-resilience report.</p>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 12px">Programme — Day 1</h6>
+              <div style="font:400 12.5px var(--font-body)">
+                <div style="display:flex;gap:16px;padding-bottom:9px;border-bottom:1px solid var(--color-divider)"><span style="width:96px;flex:none;opacity:.55">08:30–09:00</span><span style="flex:1">Registration and chapter welcome</span></div>
+                <div style="display:flex;gap:16px;padding:9px 0;border-bottom:1px solid var(--color-divider)"><span style="width:96px;flex:none;opacity:.55">09:00–09:45</span><span style="flex:1"><strong>Keynote — The state of Philippine cyber resilience</strong><br><span style="opacity:.6">Ma. Teresa Villanueva, Chair of the Board</span></span></div>
+                <div style="display:flex;gap:16px;padding:9px 0;border-bottom:1px solid var(--color-divider)"><span style="width:96px;flex:none;opacity:.55">10:00–11:15</span><span style="flex:1"><strong>Panel — Regulating without smothering: the NPC, BSP and DICT in one room</strong></span></div>
+                <div style="display:flex;gap:16px;padding:9px 0;border-bottom:1px solid var(--color-divider)"><span style="width:96px;flex:none;opacity:.55">11:30–12:15</span><span style="flex:1"><strong>Case study — Recovering a regional utility after a 9-day outage</strong></span></div>
+                <div style="display:flex;gap:16px;padding:9px 0;border-bottom:1px solid var(--color-divider)"><span style="width:96px;flex:none;opacity:.55">13:30–15:00</span><span style="flex:1"><strong>Workshop tracks — Detection · OT/ICS · Governance · Cloud</strong></span></div>
+                <div style="display:flex;gap:16px;padding-top:9px"><span style="width:96px;flex:none;opacity:.55">15:30–17:00</span><span style="flex:1"><strong>Fellows' assembly</strong> <span style="opacity:.6">(Fellow tier only)</span></span></div>
+              </div>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 12px">Speakers</h6>
+              <div style="display:flex;gap:16px">
+                <div style="display:flex;gap:10px;align-items:center"><div class="grayscale" style="width:44px;height:44px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 6px,var(--color-neutral-300) 6px 12px)"></div><div style="font:600 12px/1.35 var(--font-heading)">Ma. Teresa Villanueva<br><span style="font:400 10.5px var(--font-body);opacity:.6">Chair, CSCP</span></div></div>
+                <div style="display:flex;gap:10px;align-items:center"><div class="grayscale" style="width:44px;height:44px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 6px,var(--color-neutral-300) 6px 12px)"></div><div style="font:600 12px/1.35 var(--font-heading)">Joanna Reyes<br><span style="font:400 10.5px var(--font-body);opacity:.6">Director, DICT</span></div></div>
+                <div style="display:flex;gap:10px;align-items:center"><div class="grayscale" style="width:44px;height:44px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 6px,var(--color-neutral-300) 6px 12px)"></div><div style="font:600 12px/1.35 var(--font-heading)">Enrico Salvador<br><span style="font:400 10.5px var(--font-body);opacity:.6">OT Lead, Visayas Power</span></div></div>
+              </div>
+            </div>
+            <div style="padding:20px;overflow:hidden">
+              <div style="border:2px solid var(--color-text);padding:16px">
+                <div style="font:400 9.5px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">Your registration</div>
+                <div style="font:800 17px/1.25 var(--font-heading);margin-top:8px">Confirmed — Professional rate</div>
+                <div style="font:400 11.5px/1.6 var(--font-body);opacity:.65;margin-top:6px">Reference SUM26-4471 · Paid ₱4,500 on 02 Aug 2026 · 8 CPE credits on attendance</div>
+                <button class="btn btn-secondary btn-block">Add to calendar</button>
+                <button class="btn btn-secondary btn-block">Download receipt</button>
+              </div>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 10px">Rates by tier</h6>
+              <table class="table" style="font-size:12.5px">
+                <tbody>
+                  <tr><td>Associate</td><td style="text-align:right">₱6,000</td></tr>
+                  <tr><td style="font-weight:600;color:var(--color-accent-700)">Professional</td><td style="text-align:right;font-weight:600;color:var(--color-accent-700)">₱4,500</td></tr>
+                  <tr><td>Fellow</td><td style="text-align:right">₱3,000</td></tr>
+                  <tr><td>Corporate seat</td><td style="text-align:right">Included</td></tr>
+                  <tr><td>Non-member</td><td style="text-align:right">₱9,500</td></tr>
+                </tbody>
+              </table>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 10px">Logistics</h6>
+              <div style="font:400 12px/1.7 var(--font-body)"><div style="display:flex"><span style="opacity:.6">Venue</span><span style="margin-left:auto;text-align:right;font-weight:600">SMX Pasay, Fn. 3–5</span></div><div style="display:flex;margin-top:5px"><span style="opacity:.6">Dress</span><span style="margin-left:auto;font-weight:600">Business</span></div><div style="display:flex;margin-top:5px"><span style="opacity:.6">Attendees</span><span style="margin-left:auto;font-weight:600">862 registered</span></div></div>
+              <div class="hr" style="margin:12px 0"></div>
+              <div style="font:400 11px/1.5 var(--font-body);opacity:.6">Questions go to the Secretariat at events@cscp.ph.</div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1f Learning" data-speaker-notes="Learning catalog, framed as accreditation: CPE credit and tier access shown on every course card." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1f</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Learning — catalog</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:840px;flex:none;transform:scale(1.05);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:840px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="learning" hint-size="212px,840px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">Learning</div>
+            <div class="seg" style="margin-left:auto"><label class="seg-opt"><input type="radio" name="l1f" checked>Catalog</label><label class="seg-opt"><input type="radio" name="l1f">My learning</label><label class="seg-opt"><input type="radio" name="l1f">Pathways</label><label class="seg-opt"><input type="radio" name="l1f">Certificates</label></div>
+            <div style="width:30px;height:30px;background:var(--color-neutral-900);color:var(--color-bg);font:800 11px var(--font-heading);display:grid;place-items:center">MC</div>
+          </div>
+          <div style="padding:18px 22px;border-bottom:2px solid var(--color-divider);display:flex;gap:24px;align-items:center">
+            <div style="flex:1">
+              <div style="font:400 10px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">In progress</div>
+              <div style="font:800 19px/1.2 var(--font-heading);margin-top:7px">Incident Response Fundamentals</div>
+              <div style="font:400 12px var(--font-body);opacity:.65;margin-top:4px">Module 3 of 6 — Containment strategy · 4 CPE on completion · 1h 20m left</div>
+              <div style="height:5px;background:var(--color-neutral-300);margin-top:10px;max-width:520px"><div style="width:48%;height:100%;background:var(--color-accent)"></div></div>
+            </div>
+            <div class="btn btn-primary">Resume module 3</div>
+          </div>
+          <div style="display:flex;gap:6px;padding:10px 22px;border-bottom:1px solid var(--color-divider);align-items:center">
+            <span class="tag tag-outline">ALL TRACKS</span><span class="tag tag-neutral">DEFENSIVE OPS</span><span class="tag tag-neutral">GOVERNANCE &amp; PRIVACY</span><span class="tag tag-neutral">OT / ICS</span><span class="tag tag-neutral">APPLICATION SECURITY</span><span class="tag tag-neutral">LEADERSHIP</span>
+            <span style="margin-left:auto;font:400 11px var(--font-body);opacity:.55">38 accredited courses</span>
+          </div>
+          <div style="flex:1;overflow:hidden;padding:18px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-content:start">
+            <div style="border:1px solid var(--color-divider);display:flex;flex-direction:column">
+              <div class="grayscale" style="height:120px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div>
+              <div style="padding:13px;display:flex;flex-direction:column;gap:8px;flex:1">
+                <div class="card-kicker">Defensive operations · 6 modules</div>
+                <div style="font:800 15.5px/1.2 var(--font-heading)">Incident Response Fundamentals</div>
+                <div style="font:400 11.5px/1.55 var(--font-body);opacity:.7;flex:1">The Council's baseline IR course, mapped to the national incident reporting requirements.</div>
+                <div style="display:flex;gap:4px"><span class="tag tag-neutral">4 CPE</span><span class="tag tag-neutral">ALL TIERS</span></div>
+                <div style="height:4px;background:var(--color-neutral-300)"><div style="width:48%;height:100%;background:var(--color-accent)"></div></div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55">48% complete</div>
+              </div>
+            </div>
+            <div style="border:1px solid var(--color-divider);display:flex;flex-direction:column">
+              <div class="grayscale" style="height:120px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div>
+              <div style="padding:13px;display:flex;flex-direction:column;gap:8px;flex:1">
+                <div class="card-kicker">Governance &amp; privacy · 8 modules</div>
+                <div style="font:800 15.5px/1.2 var(--font-heading)">Data Privacy Act Compliance for Security Teams</div>
+                <div style="font:400 11.5px/1.55 var(--font-body);opacity:.7;flex:1">Breach notification, DPO duties and the 2026 NPC circulars, taught by practising DPOs.</div>
+                <div style="display:flex;gap:4px"><span class="tag tag-neutral">6 CPE</span><span class="tag tag-accent">PROFESSIONAL</span></div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:auto">Completed · certificate issued</div>
+              </div>
+            </div>
+            <div style="border:1px solid var(--color-divider);display:flex;flex-direction:column">
+              <div class="grayscale" style="height:120px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div>
+              <div style="padding:13px;display:flex;flex-direction:column;gap:8px;flex:1">
+                <div class="card-kicker">OT / ICS · 5 modules</div>
+                <div style="font:800 15.5px/1.2 var(--font-heading)">OT and ICS Security Primer for Utilities</div>
+                <div style="font:400 11.5px/1.55 var(--font-body);opacity:.7;flex:1">Purdue model, safety-first change control and segmentation for water, power and transport.</div>
+                <div style="display:flex;gap:4px"><span class="tag tag-neutral">5 CPE</span><span class="tag tag-neutral">ALL TIERS</span></div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:auto">Not started · 4h 10m</div>
+              </div>
+            </div>
+            <div style="border:1px solid var(--color-divider);display:flex;flex-direction:column">
+              <div class="grayscale" style="height:120px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div>
+              <div style="padding:13px;display:flex;flex-direction:column;gap:8px;flex:1">
+                <div class="card-kicker">Defensive operations · 4 modules</div>
+                <div style="font:800 15.5px/1.2 var(--font-heading)">Threat Hunting with Sigma</div>
+                <div style="font:400 11.5px/1.55 var(--font-body);opacity:.7;flex:1">Write, test and share detections using the Council's public ruleset for local phishing kits.</div>
+                <div style="display:flex;gap:4px"><span class="tag tag-neutral">4 CPE</span><span class="tag tag-neutral">ALL TIERS</span></div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:auto">Completed · certificate issued</div>
+              </div>
+            </div>
+            <div style="border:1px solid var(--color-divider);display:flex;flex-direction:column">
+              <div class="grayscale" style="height:120px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div>
+              <div style="padding:13px;display:flex;flex-direction:column;gap:8px;flex:1">
+                <div class="card-kicker">Leadership · 3 modules</div>
+                <div style="font:800 15.5px/1.2 var(--font-heading)">Reporting Cyber Risk to a Board</div>
+                <div style="font:400 11.5px/1.55 var(--font-body);opacity:.7;flex:1">Translating technical exposure into the language of directors, auditors and regulators.</div>
+                <div style="display:flex;gap:4px"><span class="tag tag-neutral">3 CPE</span><span class="tag tag-accent">FELLOW &amp; CORPORATE</span></div>
+                <div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:auto">Locked — upgrade to access</div>
+              </div>
+            </div>
+            <div style="border:2px solid var(--color-text);padding:14px;display:flex;flex-direction:column;gap:10px">
+              <div class="card-kicker">Pathway</div>
+              <div style="font:800 16px/1.2 var(--font-heading)">Associate → Professional pathway</div>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.7;flex:1">Five accredited courses and one tabletop exercise, 18 CPE in total. Completing the pathway satisfies the education requirement for tier promotion.</div>
+              <div style="font:400 10.5px var(--font-body);opacity:.55">3 of 6 requirements met</div>
+              <div style="height:4px;background:var(--color-neutral-300)"><div style="width:50%;height:100%;background:var(--color-accent)"></div></div>
+              <button class="btn btn-primary btn-block">View pathway</button>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1g Course player" data-speaker-notes="Course player: video on the left, module ledger on the right since CPE credit is audited." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1g</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Course player + certificate</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:840px;flex:none;transform:scale(1.05);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:840px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="learning" hint-size="212px,840px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <span style="font:400 11.5px var(--font-body)">← Catalog</span>
+            <div style="font:800 15px var(--font-heading)">Incident Response Fundamentals</div>
+            <span style="font:400 11px var(--font-body);opacity:.55">Module 3 of 6 · 4 CPE on completion</span>
+            <div style="margin-left:auto;display:flex;align-items:center;gap:10px"><span style="font:400 11px var(--font-body);opacity:.6">48% complete</span><div style="width:120px;height:4px;background:var(--color-neutral-300)"><div style="width:48%;height:100%;background:var(--color-accent)"></div></div></div>
+          </div>
+          <div style="flex:1;display:grid;grid-template-columns:1fr 306px;min-height:0">
+            <div style="border-right:2px solid var(--color-divider);display:flex;flex-direction:column;min-width:0">
+              <div class="grayscale" style="height:372px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-300) 0 10px,var(--color-neutral-400) 10px 20px);display:grid;place-items:center;position:relative">
+                <span style="font:400 10px ui-monospace,Menlo,monospace;letter-spacing:.08em;background:var(--color-bg);padding:4px 8px">LESSON VIDEO 16:9</span>
+                <div style="position:absolute;left:0;right:0;bottom:0;background:var(--color-neutral-900);padding:9px 14px;display:flex;align-items:center;gap:12px">
+                  <span style="color:var(--color-bg);font:800 12px var(--font-heading)">▶</span>
+                  <div style="flex:1;height:3px;background:rgba(243,242,242,.3)"><div style="width:34%;height:100%;background:var(--color-accent)"></div></div>
+                  <span style="color:var(--color-bg);font:400 11px var(--font-body);opacity:.8">08:12 / 24:05</span>
+                  <span style="color:var(--color-bg);font:400 11px var(--font-body);opacity:.8">1.0×</span>
+                  <span style="color:var(--color-bg);font:400 11px var(--font-body);opacity:.8">CC</span>
+                </div>
+              </div>
+              <div style="display:flex;gap:0;padding:0 22px;border-bottom:1px solid var(--color-divider)">
+                <span style="padding:10px 13px 9px;font:800 12px var(--font-heading);border-bottom:2px solid var(--color-accent);color:var(--color-accent-700)">TRANSCRIPT</span>
+                <span style="padding:10px 13px 9px;font:600 12px var(--font-heading)">RESOURCES</span>
+                <span style="padding:10px 13px 9px;font:600 12px var(--font-heading)">DISCUSSION (14)</span>
+                <span style="padding:10px 13px 9px;font:600 12px var(--font-heading)">NOTES</span>
+              </div>
+              <div style="padding:18px 22px;overflow:hidden">
+                <h4 style="margin:0 0 8px">3.2 Choosing a containment strategy under time pressure</h4>
+                <p style="font:400 13px/1.75 var(--font-body);opacity:.8;max-width:600px">Containment is a business decision made with incomplete information. In this segment we walk a regional bank through the first ninety minutes of a ransomware event: what to isolate, what to leave running, and how to record the decision so that the eventual regulator conversation is defensible.</p>
+                <p style="font:400 13px/1.75 var(--font-body);opacity:.8;max-width:600px">The Council's guidance is deliberately conservative — isolate at the segment boundary, preserve volatile evidence before rebuilding, and notify the Secretariat within twenty-four hours so that indicators can be shared with the wider membership.</p>
+                <div style="display:flex;gap:8px;margin-top:14px"><button class="btn btn-secondary">← Previous lesson</button><button class="btn btn-primary">Mark complete and continue</button></div>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;min-height:0">
+              <div style="padding:14px 18px;border-bottom:1px solid var(--color-divider)"><h6 style="margin:0">Course modules</h6></div>
+              <div style="flex:1;overflow:hidden">
+                <div style="display:flex;gap:10px;padding:11px 18px;border-bottom:1px solid var(--color-divider);align-items:baseline"><span style="width:16px;flex:none;color:var(--color-accent);font:800 12px var(--font-heading)">✓</span><div style="flex:1"><div style="font:600 12.5px/1.3 var(--font-heading)">1 · What counts as an incident</div><div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:2px">18 min · complete</div></div></div>
+                <div style="display:flex;gap:10px;padding:11px 18px;border-bottom:1px solid var(--color-divider);align-items:baseline"><span style="width:16px;flex:none;color:var(--color-accent);font:800 12px var(--font-heading)">✓</span><div style="flex:1"><div style="font:600 12.5px/1.3 var(--font-heading)">2 · Triage and severity classification</div><div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:2px">26 min · complete</div></div></div>
+                <div style="background:var(--color-surface);border-left:2px solid var(--color-accent);padding:11px 18px;border-bottom:1px solid var(--color-divider)">
+                  <div style="font:800 12.5px/1.3 var(--font-heading)">3 · Containment strategy</div>
+                  <div style="font:400 10.5px var(--font-body);opacity:.6;margin-top:4px">3 of 4 lessons · 1h 20m left</div>
+                  <div style="font:400 11.5px/1.9 var(--font-body);margin-top:7px"><div style="opacity:.55">3.1 Segment isolation — done</div><div style="font-weight:600;color:var(--color-accent-700)">3.2 Deciding under time pressure</div><div style="opacity:.55">3.3 Evidence preservation</div><div style="opacity:.55">3.4 Knowledge check</div></div>
+                </div>
+                <div style="display:flex;gap:10px;padding:11px 18px;border-bottom:1px solid var(--color-divider);align-items:baseline"><span style="width:16px;flex:none;opacity:.4;font:800 12px var(--font-heading)">4</span><div style="flex:1"><div style="font:600 12.5px/1.3 var(--font-heading)">Eradication and recovery</div><div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:2px">34 min</div></div></div>
+                <div style="display:flex;gap:10px;padding:11px 18px;border-bottom:1px solid var(--color-divider);align-items:baseline"><span style="width:16px;flex:none;opacity:.4;font:800 12px var(--font-heading)">5</span><div style="flex:1"><div style="font:600 12.5px/1.3 var(--font-heading)">Notification and regulatory duties</div><div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:2px">29 min</div></div></div>
+                <div style="display:flex;gap:10px;padding:11px 18px;border-bottom:1px solid var(--color-divider);align-items:baseline"><span style="width:16px;flex:none;opacity:.4;font:800 12px var(--font-heading)">6</span><div style="flex:1"><div style="font:600 12.5px/1.3 var(--font-heading)">Final assessment</div><div style="font:400 10.5px var(--font-body);opacity:.55;margin-top:2px">40 questions · 75% to pass</div></div></div>
+              </div>
+              <div style="border-top:2px solid var(--color-divider);padding:16px 18px">
+                <div class="card-kicker">On completion</div>
+                <div style="font:800 14px/1.25 var(--font-heading);margin-top:7px">Certificate + 4 CPE credits filed to your record</div>
+                <div style="font:400 11px/1.55 var(--font-body);opacity:.6;margin-top:5px">Credits post automatically to your 2026 accreditation total and appear on your public profile.</div>
+                <button class="btn btn-secondary btn-block" disabled>Download certificate</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1h Messages" data-speaker-notes="Messages forum feed: Reddit's mechanics in institutional dress — real names, Council-verified flag on official posts." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1h</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Messages — forum feed</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:840px;flex:none;transform:scale(1.05);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:840px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="messages" hint-size="212px,840px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">Messages</div>
+            <div class="seg"><label class="seg-opt"><input type="radio" name="s1h" checked>Hot</label><label class="seg-opt"><input type="radio" name="s1h">New</label><label class="seg-opt"><input type="radio" name="s1h">Top</label><label class="seg-opt"><input type="radio" name="s1h">Council</label></div>
+            <span style="font:400 11px var(--font-body);opacity:.55;margin-left:6px">Karma 312</span>
+            <button class="btn btn-primary" style="margin-left:auto">New post</button>
+          </div>
+          <div style="flex:1;display:flex;min-height:0">
+            <div style="flex:1;overflow:hidden;min-width:0">
+              <div style="display:flex;border-bottom:1px solid var(--color-divider);background:var(--color-surface)">
+                <div style="width:52px;flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 0;border-right:1px solid var(--color-divider)"><span style="font:800 13px var(--font-heading);color:var(--color-accent)">▲</span><span style="font:800 13px var(--font-heading)">214</span><span style="font:800 13px var(--font-heading);opacity:.35">▼</span></div>
+                <div style="flex:1;padding:13px 18px;min-width:0">
+                  <div style="display:flex;align-items:center;gap:8px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600;color:var(--color-accent-700)">c/incidents-ph</span><span>·</span><span>Miguel Cruz · Aurora Health Network</span><span>·</span><span>2h</span><span class="tag tag-outline">PINNED</span></div>
+                  <div style="font:800 17px/1.25 var(--font-heading);margin-top:6px">Phishing wave impersonating a government payroll portal — IOCs and Sigma rule inside</div>
+                  <p style="font:400 12.5px/1.6 var(--font-body);opacity:.72;margin:6px 0 0;max-width:640px">Three member organisations reported the same kit since Thursday. Landing pages rotate through look-alike domains and the payload is a credential harvester with MFA relay. Full indicator list and a tested Sigma rule below…</p>
+                  <div style="display:flex;gap:14px;margin-top:10px;font:600 11px var(--font-heading);opacity:.7"><span>41 comments</span><span>Share</span><span>Save</span><span>Report</span></div>
+                </div>
+                <div class="grayscale" style="width:116px;height:80px;flex:none;margin:13px 18px 13px 0;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+              </div>
+              <div style="display:flex;border-bottom:1px solid var(--color-divider)">
+                <div style="width:52px;flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 0;border-right:1px solid var(--color-divider)"><span style="font:800 13px var(--font-heading);opacity:.35">▲</span><span style="font:800 13px var(--font-heading)">96</span><span style="font:800 13px var(--font-heading);opacity:.35">▼</span></div>
+                <div style="flex:1;padding:13px 18px;min-width:0">
+                  <div style="display:flex;align-items:center;gap:8px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600;color:var(--color-accent-700)">c/govrisk</span><span>·</span><span>Katrina Bautista · Isla Fintech</span><span>·</span><span>5h</span></div>
+                  <div style="font:800 17px/1.25 var(--font-heading);margin-top:6px">NPC circular 2026-02: what actually changes for breach notification timelines</div>
+                  <p style="font:400 12.5px/1.6 var(--font-body);opacity:.72;margin:6px 0 0;max-width:640px">Read it twice and I think the practical change is narrower than the LinkedIn commentary suggests. Here is a clause-by-clause comparison against the 2023 rules…</p>
+                  <div style="display:flex;gap:14px;margin-top:10px;font:600 11px var(--font-heading);opacity:.7"><span>18 comments</span><span>Share</span><span>Save</span></div>
+                </div>
+              </div>
+              <div style="display:flex;border-bottom:1px solid var(--color-divider)">
+                <div style="width:52px;flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 0;border-right:1px solid var(--color-divider)"><span style="font:800 13px var(--font-heading);opacity:.35">▲</span><span style="font:800 13px var(--font-heading)">88</span><span style="font:800 13px var(--font-heading);opacity:.35">▼</span></div>
+                <div style="flex:1;padding:13px 18px;min-width:0">
+                  <div style="display:flex;align-items:center;gap:8px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600;color:var(--color-accent-700)">c/advisories</span><span>·</span><span>CSCP Secretariat</span><span>·</span><span>6h</span><span class="tag tag-accent">COUNCIL VERIFIED</span></div>
+                  <div style="font:800 17px/1.25 var(--font-heading);margin-top:6px">Advisory 2026-11: unpatched VPN appliances actively exploited in the PH financial sector</div>
+                  <p style="font:400 12.5px/1.6 var(--font-body);opacity:.72;margin:6px 0 0;max-width:640px">Patch guidance, affected versions and detection notes. Corporate members should acknowledge receipt on behalf of their organisation.</p>
+                  <div style="display:flex;gap:14px;margin-top:10px;font:600 11px var(--font-heading);opacity:.7"><span>7 comments</span><span>Acknowledge</span><span>Share</span></div>
+                </div>
+              </div>
+              <div style="display:flex;border-bottom:1px solid var(--color-divider)">
+                <div style="width:52px;flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 0;border-right:1px solid var(--color-divider)"><span style="font:800 13px var(--font-heading);opacity:.35">▲</span><span style="font:800 13px var(--font-heading)">74</span><span style="font:800 13px var(--font-heading);opacity:.35">▼</span></div>
+                <div style="flex:1;padding:13px 18px;min-width:0">
+                  <div style="display:flex;align-items:center;gap:8px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600;color:var(--color-accent-700)">c/careers</span><span>·</span><span>Anonymous member</span><span>·</span><span>8h</span><span class="tag tag-neutral">ANON ALLOWED</span></div>
+                  <div style="font:800 17px/1.25 var(--font-heading);margin-top:6px">Salary bands for SOC L2 in Metro Manila, mid-2026 — crowdsourced sheet</div>
+                  <div style="display:flex;gap:14px;margin-top:10px;font:600 11px var(--font-heading);opacity:.7"><span>62 comments</span><span>Share</span><span>Save</span></div>
+                </div>
+              </div>
+              <div style="display:flex;border-bottom:1px solid var(--color-divider)">
+                <div style="width:52px;flex:none;display:flex;flex-direction:column;align-items:center;gap:3px;padding:14px 0;border-right:1px solid var(--color-divider)"><span style="font:800 13px var(--font-heading);opacity:.35">▲</span><span style="font:800 13px var(--font-heading)">51</span><span style="font:800 13px var(--font-heading);opacity:.35">▼</span></div>
+                <div style="flex:1;padding:13px 18px;min-width:0">
+                  <div style="display:flex;align-items:center;gap:8px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600;color:var(--color-accent-700)">c/threat-intel</span><span>·</span><span>Rodel Ang · Kalayaan Telecom</span><span>·</span><span>11h</span></div>
+                  <div style="font:800 17px/1.25 var(--font-heading);margin-top:6px">Sharing our Sigma ruleset for the payroll-portal kit</div>
+                  <div style="display:flex;gap:14px;margin-top:10px;font:600 11px var(--font-heading);opacity:.7"><span>9 comments</span><span>Share</span><span>Save</span></div>
+                </div>
+              </div>
+            </div>
+            <div style="width:262px;flex:none;border-left:2px solid var(--color-divider);padding:16px 18px;overflow:hidden">
+              <h6 style="margin:0 0 10px">Your communities</h6>
+              <div style="font:400 12.5px/2 var(--font-body)">
+                <div style="display:flex"><span style="font-weight:600">c/incidents-ph</span><span style="margin-left:auto;opacity:.5">MOD</span></div>
+                <div style="display:flex"><span style="font-weight:600">c/threat-intel</span><span style="margin-left:auto;opacity:.5">MOD</span></div>
+                <div>c/govrisk</div>
+                <div>c/appsec</div>
+                <div>c/ot-ics</div>
+                <div>c/careers</div>
+                <div>c/chapter-ncr</div>
+              </div>
+              <div class="btn btn-ghost" style="padding-left:0">Browse all 24 →</div>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 10px">Community rules</h6>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.7">
+                <div style="padding-bottom:7px;border-bottom:1px solid var(--color-divider)">1 · Post under your real name unless the community allows anonymity.</div>
+                <div style="padding:7px 0;border-bottom:1px solid var(--color-divider)">2 · No client-identifying incident detail without written consent.</div>
+                <div style="padding:7px 0;border-bottom:1px solid var(--color-divider)">3 · Vendors disclose commercial interest in the post body.</div>
+                <div style="padding-top:7px">4 · Advisories marked Council Verified are the only official Council position.</div>
+              </div>
+              <div class="hr"></div>
+              <h6 style="margin:0 0 8px">Moderation</h6>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.7">Moderated by member volunteers with Secretariat oversight. 3 items in the queue.</div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1i Thread detail" data-speaker-notes="Nested comments drawn with the system's own rules — depth as a left divider, no rounded bubbles." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1i</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Thread detail — nested comments</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1060px;height:1000px;flex:none;transform:scale(0.9);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1060px;height:1000px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="messages" hint-size="212px,1000px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:12px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <span style="font:400 11.5px var(--font-body)">← c/incidents-ph</span>
+            <span style="font:400 11px var(--font-body);opacity:.55">41 comments · sorted by Best</span>
+          </div>
+          <div style="flex:1;overflow:hidden;padding:20px 22px">
+            <div style="display:flex;gap:14px">
+              <div style="width:44px;flex:none;display:flex;flex-direction:column;align-items:center;gap:3px"><span style="font:800 14px var(--font-heading);color:var(--color-accent)">▲</span><span style="font:800 14px var(--font-heading)">214</span><span style="font:800 14px var(--font-heading);opacity:.35">▼</span></div>
+              <div style="flex:1;min-width:0">
+                <div style="display:flex;align-items:center;gap:8px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600;color:var(--color-accent-700)">c/incidents-ph</span><span>·</span><span>Miguel Cruz · Aurora Health Network</span><span class="tag tag-outline">MODERATOR</span><span>·</span><span>2h</span></div>
+                <h3 style="margin:8px 0 0;font-size:23px;max-width:660px">Phishing wave impersonating a government payroll portal — IOCs and Sigma rule inside</h3>
+                <p style="font:400 13px/1.75 var(--font-body);opacity:.82;margin:10px 0 0;max-width:660px">Three member organisations reported the same kit since Thursday. Landing pages rotate through look-alike domains registered in the last fourteen days; the payload is a credential harvester with an MFA relay, and the operators are working office hours in UTC+8.</p>
+                <div style="border-left:2px solid var(--color-divider);padding:10px 0 10px 14px;margin:14px 0;font:400 12px/1.8 ui-monospace,Menlo,monospace;opacity:.85">payroll-gov-ph[.]net<br>gov-payslip-verify[.]com<br>sha256 4f2a…9c11 — harvester.js<br>203.0.113[.]88 — relay</div>
+                <div style="display:flex;gap:14px;font:600 11px var(--font-heading);opacity:.7"><span>41 comments</span><span>Share</span><span>Save</span><span>Report</span><span style="color:var(--color-accent-700)">Submit to Secretariat as advisory</span></div>
+              </div>
+            </div>
+            <div class="hr"></div>
+            <div style="display:flex;gap:8px;align-items:center;margin-bottom:16px">
+              <input class="input" style="flex:1" placeholder="Comment as Miguel Cruz — real names only in this community">
+              <button class="btn btn-primary">Reply</button>
+            </div>
+            <div style="display:flex;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--color-divider)">
+              <div style="width:30px;flex:none;display:flex;flex-direction:column;align-items:center;gap:2px"><span style="font:800 11px var(--font-heading);opacity:.35">▲</span><span style="font:800 11px var(--font-heading)">64</span><span style="font:800 11px var(--font-heading);opacity:.35">▼</span></div>
+              <div style="flex:1">
+                <div style="display:flex;align-items:center;gap:7px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600">Rodel Ang · Kalayaan Telecom</span><span class="tag tag-accent">FELLOW</span><span>·</span><span>1h</span></div>
+                <p style="font:400 12.5px/1.7 var(--font-body);margin:5px 0 0;max-width:640px">We saw the same relay IP on Wednesday night. Blocking at the resolver killed it for us; the kit does not fall back to raw IP. Adding our detection to the shared ruleset now.</p>
+                <div style="display:flex;gap:12px;margin-top:7px;font:600 10.5px var(--font-heading);opacity:.7"><span>Reply</span><span>Share</span><span>Report</span></div>
+                <div style="border-left:2px solid var(--color-divider);padding-left:14px;margin-top:12px">
+                  <div style="display:flex;gap:12px">
+                    <div style="width:30px;flex:none;display:flex;flex-direction:column;align-items:center;gap:2px"><span style="font:800 11px var(--font-heading);opacity:.35">▲</span><span style="font:800 11px var(--font-heading)">28</span><span style="font:800 11px var(--font-heading);opacity:.35">▼</span></div>
+                    <div style="flex:1">
+                      <div style="display:flex;align-items:center;gap:7px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600">CSCP Secretariat</span><span class="tag tag-accent">COUNCIL VERIFIED</span><span>·</span><span>47m</span></div>
+                      <p style="font:400 12.5px/1.7 var(--font-body);margin:5px 0 0;max-width:600px">Thank you both. We are folding these indicators into Advisory 2026-11 and will circulate to corporate member security contacts this afternoon.</p>
+                      <div style="display:flex;gap:12px;margin-top:7px;font:600 10.5px var(--font-heading);opacity:.7"><span>Reply</span><span>Share</span></div>
+                      <div style="border-left:2px solid var(--color-divider);padding-left:14px;margin-top:12px">
+                        <div style="display:flex;gap:12px">
+                          <div style="width:30px;flex:none;display:flex;flex-direction:column;align-items:center;gap:2px"><span style="font:800 11px var(--font-heading);opacity:.35">▲</span><span style="font:800 11px var(--font-heading)">11</span><span style="font:800 11px var(--font-heading);opacity:.35">▼</span></div>
+                          <div style="flex:1">
+                            <div style="display:flex;align-items:center;gap:7px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600">Arlene Pascual · Bureau of Internal Revenue</span><span>·</span><span>31m</span></div>
+                            <p style="font:400 12.5px/1.7 var(--font-body);margin:5px 0 0;max-width:560px">Can the advisory include the resolver-block guidance explicitly? Our change board will want the Council's wording rather than mine.</p>
+                            <div style="display:flex;gap:12px;margin-top:7px;font:600 10.5px var(--font-heading);opacity:.7"><span>Reply</span><span>Share</span></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--color-divider)">
+              <div style="width:30px;flex:none;display:flex;flex-direction:column;align-items:center;gap:2px"><span style="font:800 11px var(--font-heading);opacity:.35">▲</span><span style="font:800 11px var(--font-heading)">37</span><span style="font:800 11px var(--font-heading);opacity:.35">▼</span></div>
+              <div style="flex:1">
+                <div style="display:flex;align-items:center;gap:7px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600">Enrico Salvador · Visayas Power Grid</span><span>·</span><span>52m</span></div>
+                <p style="font:400 12.5px/1.7 var(--font-body);margin:5px 0 0;max-width:640px">Nothing on our OT side, but our corporate payroll team received two of these. Reminder that the finance department is inside your threat model whether you like it or not.</p>
+                <div style="display:flex;gap:12px;margin-top:7px;font:600 10.5px var(--font-heading);opacity:.7"><span>Reply</span><span>Share</span><span>Report</span></div>
+              </div>
+            </div>
+            <div style="display:flex;gap:12px;padding:14px 0">
+              <div style="width:30px;flex:none;display:flex;flex-direction:column;align-items:center;gap:2px"><span style="font:800 11px var(--font-heading);opacity:.35">▲</span><span style="font:800 11px var(--font-heading)">9</span><span style="font:800 11px var(--font-heading);opacity:.35">▼</span></div>
+              <div style="flex:1">
+                <div style="display:flex;align-items:center;gap:7px;font:400 11px var(--font-body);opacity:.65"><span style="font-weight:600">Vendor account · Northgate Security</span><span class="tag tag-neutral">COMMERCIAL INTEREST</span><span>·</span><span>22m</span></div>
+                <p style="font:400 12.5px/1.7 var(--font-body);margin:5px 0 0;max-width:640px">Disclosure: we sell email security. Our telemetry shows the same kit across four other sectors — happy to share the anonymised set with the Secretariat, no strings.</p>
+                <div style="display:flex;gap:12px;margin-top:7px;font:600 10.5px var(--font-heading);opacity:.7"><span>Reply</span><span>Share</span><span>Report</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1j Announcements" data-speaker-notes="Announcements are one-way and unvotable — the opposite of Messages — with typed notices and acknowledgement tracking." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1j</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Announcements</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1060px;height:850px;flex:none;transform:scale(1.03);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1060px;height:850px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="announcements" hint-size="212px,850px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">Announcements</div>
+            <span style="font:400 11px var(--font-body);opacity:.55">3 unread</span>
+            <div class="seg" style="margin-left:auto"><label class="seg-opt"><input type="radio" name="a1j" checked>All</label><label class="seg-opt"><input type="radio" name="a1j">Official</label><label class="seg-opt"><input type="radio" name="a1j">Advisories</label><label class="seg-opt"><input type="radio" name="a1j">Chapter</label></div>
+          </div>
+          <div style="flex:1;overflow:hidden">
+            <div style="display:flex;gap:18px;padding:18px 22px;border-bottom:1px solid var(--color-divider);border-left:3px solid var(--color-accent)">
+              <div style="width:82px;flex:none;font:400 11px/1.5 var(--font-body);opacity:.6">14 Aug 2026<br>09:00</div>
+              <div style="flex:1">
+                <div style="display:flex;gap:6px;align-items:center"><span class="tag tag-accent">OFFICIAL</span><span class="tag tag-neutral">ACTION REQUIRED</span></div>
+                <div style="font:800 18px/1.25 var(--font-heading);margin-top:9px">2026 accreditation cycle opens 1 September</div>
+                <p style="font:400 12.5px/1.7 var(--font-body);opacity:.75;margin:7px 0 0;max-width:640px">Members applying for or maintaining Fellow status must file two endorsements and complete 24 CPE credits before 15 October. The Secretariat will run two online clinics for first-time applicants.</p>
+                <div style="display:flex;gap:8px;margin-top:11px"><button class="btn btn-primary">Open checklist</button><button class="btn btn-secondary">Mark as read</button></div>
+              </div>
+            </div>
+            <div style="display:flex;gap:18px;padding:18px 22px;border-bottom:1px solid var(--color-divider);border-left:3px solid var(--color-accent)">
+              <div style="width:82px;flex:none;font:400 11px/1.5 var(--font-body);opacity:.6">12 Aug 2026<br>16:40</div>
+              <div style="flex:1">
+                <div style="display:flex;gap:6px;align-items:center"><span class="tag tag-accent">ADVISORY 2026-11</span><span class="tag tag-neutral">FINANCIAL SECTOR</span></div>
+                <div style="font:800 18px/1.25 var(--font-heading);margin-top:9px">Exploitation of unpatched VPN appliances in the financial sector</div>
+                <p style="font:400 12.5px/1.7 var(--font-body);opacity:.75;margin:7px 0 0;max-width:640px">Affected versions, patch guidance and detection notes. Corporate member representatives are asked to acknowledge on behalf of their organisation within five working days.</p>
+                <div style="display:flex;gap:8px;margin-top:11px"><button class="btn btn-primary">Read advisory</button><button class="btn btn-secondary">Acknowledge for Aurora Health</button></div>
+              </div>
+            </div>
+            <div style="display:flex;gap:18px;padding:18px 22px;border-bottom:1px solid var(--color-divider);border-left:3px solid var(--color-accent)">
+              <div style="width:82px;flex:none;font:400 11px/1.5 var(--font-body);opacity:.6">08 Aug 2026<br>11:15</div>
+              <div style="flex:1">
+                <div style="display:flex;gap:6px;align-items:center"><span class="tag tag-neutral">GOVERNANCE</span></div>
+                <div style="font:800 18px/1.25 var(--font-heading);margin-top:9px">Notice of the Annual General Meeting and Board election</div>
+                <p style="font:400 12.5px/1.7 var(--font-body);opacity:.75;margin:7px 0 0;max-width:640px">The AGM convenes on 15 October at the Summit venue. Three trustee seats are open; nominations close 20 September. Professional and Fellow members in good standing may vote.</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:18px;padding:18px 22px;border-bottom:1px solid var(--color-divider);opacity:.72">
+              <div style="width:82px;flex:none;font:400 11px/1.5 var(--font-body);opacity:.6">01 Aug 2026<br>08:30</div>
+              <div style="flex:1">
+                <div style="display:flex;gap:6px;align-items:center"><span class="tag tag-neutral">CHAPTER · CEBU</span></div>
+                <div style="font:800 18px/1.25 var(--font-heading);margin-top:9px">Cebu Chapter elects new chapter council</div>
+                <p style="font:400 12.5px/1.7 var(--font-body);opacity:.75;margin:7px 0 0;max-width:640px">Results of the 28 July chapter election, and the 2026–2027 chapter programme.</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:18px;padding:18px 22px;opacity:.72">
+              <div style="width:82px;flex:none;font:400 11px/1.5 var(--font-body);opacity:.6">24 Jul 2026<br>14:00</div>
+              <div style="flex:1">
+                <div style="display:flex;gap:6px;align-items:center"><span class="tag tag-neutral">PARTNERSHIP</span></div>
+                <div style="font:800 18px/1.25 var(--font-heading);margin-top:9px">Council signs memorandum with the national CERT on indicator sharing</div>
+                <p style="font:400 12.5px/1.7 var(--font-body);opacity:.75;margin:7px 0 0;max-width:640px">Members contributing verified indicators will receive attribution in quarterly threat reports.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1k About" data-speaker-notes="About page: purpose runs full width in the system's red poster field, then mission, vision and the board." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1k</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">About — purpose, mission, vision, board</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1060px;height:1000px;flex:none;transform:scale(0.9);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1060px;height:1000px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="about" hint-size="212px,1000px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0;overflow:hidden">
+          <div style="display:flex;align-items:center;gap:14px;padding:11px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">About the Council</div>
+            <div class="seg" style="margin-left:auto"><label class="seg-opt"><input type="radio" name="ab1k" checked>Purpose</label><label class="seg-opt"><input type="radio" name="ab1k">Board</label><label class="seg-opt"><input type="radio" name="ab1k">Committees</label><label class="seg-opt"><input type="radio" name="ab1k">Chapters</label><label class="seg-opt"><input type="radio" name="ab1k">Bylaws</label></div>
+          </div>
+          <div style="background:var(--color-accent);color:var(--color-bg);padding:34px 26px">
+            <div style="font:400 10px var(--font-body);letter-spacing:.16em;text-transform:uppercase;opacity:.85">Massive transformative purpose</div>
+            <div style="font:800 40px/1.05 var(--font-heading);letter-spacing:-.025em;margin-top:14px;max-width:720px">A Philippines that can defend itself — every institution, every sector, every province.</div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;border-bottom:2px solid var(--color-divider)">
+            <div style="padding:24px 26px;border-right:1px solid var(--color-divider)">
+              <h6 style="margin:0 0 10px">Mission</h6>
+              <p style="font:400 13.5px/1.75 var(--font-body);margin:0;max-width:400px">We convene the country's cybersecurity practitioners, set the standard for professional practice, and build the capability of the people who defend Philippine institutions — through accreditation, accredited learning, and the disciplined sharing of what we each see in the field.</p>
+            </div>
+            <div style="padding:24px 26px">
+              <h6 style="margin:0 0 10px">Vision</h6>
+              <p style="font:400 13.5px/1.75 var(--font-body);margin:0;max-width:400px">By 2035 the Philippines is recognised across ASEAN as a trusted digital economy, defended by a profession that is credentialed, connected and answerable to a common standard of conduct.</p>
+            </div>
+          </div>
+          <div style="display:flex;border-bottom:2px solid var(--color-divider)">
+            <div style="padding:20px 26px;border-right:1px solid var(--color-divider);flex:1"><div style="font:800 26px/1 var(--font-heading)">2016</div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Founded</div></div>
+            <div style="padding:20px 26px;border-right:1px solid var(--color-divider);flex:1"><div style="font:800 26px/1 var(--font-heading)">4,218</div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Members</div></div>
+            <div style="padding:20px 26px;border-right:1px solid var(--color-divider);flex:1"><div style="font:800 26px/1 var(--font-heading)">5</div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Chapters</div></div>
+            <div style="padding:20px 26px;flex:1"><div style="font:800 26px/1 var(--font-heading)">96</div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Corporate members</div></div>
+          </div>
+          <div style="padding:24px 26px">
+            <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:16px"><h4 style="margin:0">Board of Trustees, 2025–2027</h4><span style="font:400 11px var(--font-body);opacity:.55;margin-left:auto">Elected by the members at the Annual General Meeting</span></div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px">
+              <div><div class="grayscale" style="height:132px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent);margin-top:10px">Chair</div><div style="font:800 14.5px/1.2 var(--font-heading);margin-top:5px">Ma. Teresa Villanueva</div><div style="font:400 11px/1.5 var(--font-body);opacity:.65;margin-top:3px">CISO, National Development Bank</div></div>
+              <div><div class="grayscale" style="height:132px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent);margin-top:10px">Vice Chair</div><div style="font:800 14.5px/1.2 var(--font-heading);margin-top:5px">Rodel Ang</div><div style="font:400 11px/1.5 var(--font-body);opacity:.65;margin-top:3px">Head of SecOps, Kalayaan Telecom</div></div>
+              <div><div class="grayscale" style="height:132px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent);margin-top:10px">Secretary General</div><div style="font:800 14.5px/1.2 var(--font-heading);margin-top:5px">Joanna Reyes</div><div style="font:400 11px/1.5 var(--font-body);opacity:.65;margin-top:3px">Director, Cybersecurity Bureau, DICT</div></div>
+              <div><div class="grayscale" style="height:132px;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 8px,var(--color-neutral-300) 8px 16px)"></div><div style="font:400 9.5px var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent);margin-top:10px">Treasurer</div><div style="font:800 14.5px/1.2 var(--font-heading);margin-top:5px">Katrina Bautista</div><div style="font:400 11px/1.5 var(--font-body);opacity:.65;margin-top:3px">DPO &amp; Head of Risk, Isla Fintech</div></div>
+            </div>
+            <div class="hr"></div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;font:400 12px/1.6 var(--font-body)">
+              <div><div style="font:600 12.5px var(--font-heading)">Enrico Salvador</div><div style="opacity:.6">Trustee · Cebu Chapter</div></div>
+              <div><div style="font:600 12.5px var(--font-heading)">Danilo Ocampo</div><div style="opacity:.6">Trustee · Academe</div></div>
+              <div><div style="font:600 12.5px var(--font-heading)">Arlene Pascual</div><div style="opacity:.6">Trustee · Government</div></div>
+              <div><div style="font:600 12.5px var(--font-heading)">Victor Lim</div><div style="opacity:.6">Trustee · Logistics &amp; transport</div></div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="1l Sign-in" data-speaker-notes="Sign-in states the professional standard; tier selection is the vetting moment, verification stated before payment." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:#201e1d;color:#f3f2f2;display:inline-block;padding:3px 8px">1l</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Sign-in and tier selection</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="transform:scale(1.05)"><div style="display:flex;gap:24px;flex-wrap:wrap">
+        <div class="dv-card" style="width:820px;height:520px;overflow:hidden;background:var(--color-bg);display:flex">
+          <div style="width:340px;flex:none;background:var(--color-accent);color:var(--color-bg);padding:28px 26px;display:flex;flex-direction:column">
+            <div style="font:800 16px/1.06 var(--font-heading);letter-spacing:-.02em">CYBER SECURITY<br>COUNCIL<br>PHILIPPINES</div>
+            <div style="font:800 27px/1.12 var(--font-heading);letter-spacing:-.02em;margin-top:auto">A profession is only as strong as the standard it holds itself to.</div>
+            <div style="font:400 11.5px/1.6 var(--font-body);opacity:.85;margin-top:14px">4,218 members · 5 chapters · 96 corporate members</div>
+          </div>
+          <div style="flex:1;padding:28px 26px;display:flex;flex-direction:column">
+            <h3 style="margin:0 0 4px">Member sign-in</h3>
+            <div style="font:400 12px var(--font-body);opacity:.65">Use the email address on your membership record.</div>
+            <div class="field" style="margin-top:20px"><label>Email address</label><input class="input" value="miguel.cruz@aurorahealth.ph"></div>
+            <div class="field" style="margin-top:12px"><label>Password</label><input class="input" type="password" value="............"></div>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:14px"><label class="radio"><input type="checkbox" checked><span class="dot"></span>Keep me signed in</label><span style="margin-left:auto;font:400 11.5px var(--font-body)">Forgot password</span></div>
+            <button class="btn btn-primary btn-block" style="margin-top:18px">Sign in</button>
+            <button class="btn btn-secondary btn-block">Sign in with your corporate identity provider</button>
+            <div style="margin-top:auto;border-top:1px solid var(--color-divider);padding-top:14px;font:400 11.5px/1.6 var(--font-body);opacity:.7">Not yet a member? Apply for membership — applications are reviewed by the Secretariat within five working days.</div>
+          </div>
+        </div>
+        <div class="dv-card" style="width:820px;height:520px;overflow:hidden;background:var(--color-bg);display:flex;flex-direction:column">
+          <div style="display:flex;align-items:center;gap:14px;padding:12px 22px;border-bottom:2px solid var(--color-divider)">
+            <div style="font:800 15px var(--font-heading)">Apply for membership</div>
+            <span style="font:400 11px var(--font-body);opacity:.55">Step 2 of 4 — Choose your tier</span>
+            <div style="margin-left:auto;display:flex;gap:4px"><span style="width:34px;height:3px;background:var(--color-accent)"></span><span style="width:34px;height:3px;background:var(--color-accent)"></span><span style="width:34px;height:3px;background:var(--color-neutral-300)"></span><span style="width:34px;height:3px;background:var(--color-neutral-300)"></span></div>
+          </div>
+          <div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);min-height:0">
+            <div style="padding:18px;border-right:1px solid var(--color-divider);display:flex;flex-direction:column;gap:9px">
+              <div class="card-kicker">Individual</div>
+              <div style="font:800 17px var(--font-heading)">Associate</div>
+              <div style="font:800 21px var(--font-heading)">Free</div>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.72;flex:1">Directory listing, all chapter meetups, the forum, and courses marked all-tier. For students and those entering the field.</div>
+              <label class="radio"><input type="radio" name="tier"><span class="dot"></span>Select</label>
+            </div>
+            <div style="padding:18px;border-right:1px solid var(--color-divider);border-top:3px solid var(--color-accent);display:flex;flex-direction:column;gap:9px;background:var(--color-surface)">
+              <div class="card-kicker">Individual · Recommended</div>
+              <div style="font:800 17px var(--font-heading)">Professional</div>
+              <div style="font:800 21px var(--font-heading)">₱2,500<span style="font:400 11px var(--font-body);opacity:.6"> /year</span></div>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.72;flex:1">Everything in Associate, plus accredited courses, CPE tracking, member event rates and voting rights. Requires two years of verified practice.</div>
+              <label class="radio"><input type="radio" name="tier" checked><span class="dot"></span>Selected</label>
+            </div>
+            <div style="padding:18px;border-right:1px solid var(--color-divider);display:flex;flex-direction:column;gap:9px">
+              <div class="card-kicker">Individual</div>
+              <div style="font:800 17px var(--font-heading)">Fellow</div>
+              <div style="font:800 21px var(--font-heading)">₱6,000<span style="font:400 11px var(--font-body);opacity:.6"> /year</span></div>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.72;flex:1">Everything in Professional, plus the Fellows' assembly, executive briefings, and eligibility for the Board. Requires two Fellow endorsements.</div>
+              <label class="radio"><input type="radio" name="tier"><span class="dot"></span>Select</label>
+            </div>
+            <div style="padding:18px;display:flex;flex-direction:column;gap:9px">
+              <div class="card-kicker">Organisation</div>
+              <div style="font:800 17px var(--font-heading)">Corporate</div>
+              <div style="font:800 21px var(--font-heading)">₱75,000<span style="font:400 11px var(--font-body);opacity:.6"> /year</span></div>
+              <div style="font:400 11.5px/1.6 var(--font-body);opacity:.72;flex:1">Ten Professional seats, an organisation profile, advisory acknowledgement workflow and two summit passes. Additional seats ₱6,000 each.</div>
+              <label class="radio"><input type="radio" name="tier"><span class="dot"></span>Select</label>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;padding:14px 22px;border-top:2px solid var(--color-divider)">
+            <div style="font:400 11.5px/1.5 var(--font-body);opacity:.7;max-width:520px">Professional and Fellow applications are verified by the Secretariat before payment is taken. You will be asked for employment details and one referee in the next step.</div>
+            <button class="btn btn-secondary" style="margin-left:auto">Back</button>
+            <button class="btn btn-primary">Continue to verification</button>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="2a Masthead nav" data-speaker-notes="Variation: horizontal masthead nav instead of a left rail — reads more like an institutional website." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:var(--color-accent);color:#fff;display:inline-block;padding:3px 8px">2a</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Variation — horizontal masthead nav</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1280px;height:660px;flex:none;transform:scale(1.28);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1280px;height:660px;overflow:hidden;background:var(--color-bg);display:flex;flex-direction:column">
+        <div style="display:flex;align-items:baseline;gap:14px;padding:14px 24px 12px;border-bottom:1px solid var(--color-divider)">
+          <div style="font:800 16px/1 var(--font-heading);letter-spacing:-.02em">CYBER SECURITY COUNCIL PHILIPPINES</div>
+          <div style="font:400 9px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent)">Member Platform</div>
+          <div style="margin-left:auto;display:flex;align-items:center;gap:12px">
+            <span style="font:400 11px var(--font-body);opacity:.6">M. Cruz · Professional · NCR</span>
+            <div style="width:28px;height:28px;background:var(--color-neutral-900);color:var(--color-bg);font:800 10px var(--font-heading);display:grid;place-items:center">MC</div>
+          </div>
+        </div>
+        <div style="display:flex;align-items:stretch;padding:0 24px;border-bottom:2px solid var(--color-divider);gap:0">
+          <div style="padding:11px 16px 10px;font:800 12px var(--font-heading);letter-spacing:.02em;background:var(--color-accent);color:var(--color-bg)">DASHBOARD</div>
+          <div style="padding:11px 16px 10px;font:600 12px var(--font-heading)">DIRECTORY</div>
+          <div style="padding:11px 16px 10px;font:600 12px var(--font-heading)">EVENTS</div>
+          <div style="padding:11px 16px 10px;font:600 12px var(--font-heading)">LEARNING</div>
+          <div style="padding:11px 16px 10px;font:600 12px var(--font-heading)">MESSAGES</div>
+          <div style="padding:11px 16px 10px;font:600 12px var(--font-heading)">ANNOUNCEMENTS</div>
+          <div style="padding:11px 16px 10px;font:600 12px var(--font-heading)">ABOUT</div>
+          <label style="margin-left:auto;display:flex;align-items:center;gap:7px;width:240px;background:var(--color-surface);border:1px solid var(--color-divider);padding:0 9px;align-self:center;height:32px">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="opacity:.55"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+            <span style="font-size:12px;opacity:.5">Search the Council</span>
+          </label>
+        </div>
+        <div style="padding:24px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:2px solid var(--color-divider)">
+          <div style="padding-right:20px;border-right:1px solid var(--color-divider)"><div style="font:800 34px/1 var(--font-heading)">4,218</div><div style="font:400 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Members in good standing</div></div>
+          <div style="padding:0 20px;border-right:1px solid var(--color-divider)"><div style="font:800 34px/1 var(--font-heading)">18<span style="font-size:16px;opacity:.5">/24</span></div><div style="font:400 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Your CPE credits, 2026</div></div>
+          <div style="padding:0 20px;border-right:1px solid var(--color-divider)"><div style="font:800 34px/1 var(--font-heading);color:var(--color-accent-700)">84</div><div style="font:400 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Days to renewal</div></div>
+          <div style="padding-left:20px"><div style="font:800 34px/1 var(--font-heading)">312</div><div style="font:400 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:6px">Forum karma</div></div>
+        </div>
+        <div style="flex:1;display:grid;grid-template-columns:1.4fr 1fr;gap:0;min-height:0">
+          <div style="border-right:2px solid var(--color-divider);padding:20px 24px">
+            <h6 style="margin:0 0 12px">Next in your calendar</h6>
+            <div style="display:flex;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--color-divider)">
+              <div style="width:64px;flex:none;text-align:left"><div style="font:800 26px/1 var(--font-heading)">14</div><div style="font:600 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6">OCT</div></div>
+              <div><div style="font:800 16px/1.2 var(--font-heading)">National Cyber Resilience Summit 2026</div><div style="font:400 12px var(--font-body);opacity:.65;margin-top:4px">SMX Convention Center, Pasay · 2 days · 8 CPE credits</div><div style="display:flex;gap:5px;margin-top:8px"><span class="tag tag-accent">REGISTERED</span><span class="tag tag-neutral">FLAGSHIP</span></div></div>
+            </div>
+            <div style="display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--color-divider)">
+              <div style="width:64px;flex:none"><div style="font:800 26px/1 var(--font-heading)">29</div><div style="font:600 10px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6">AUG</div></div>
+              <div><div style="font:800 16px/1.2 var(--font-heading)">Tabletop Exercise: Ransomware in a Regional Bank</div><div style="font:400 12px var(--font-body);opacity:.65;margin-top:4px">Online workshop · 3 hours · Professional tier and above</div></div>
+            </div>
+            <h6 style="margin:20px 0 12px">Continue learning</h6>
+            <div style="border:1px solid var(--color-divider);padding:14px;display:flex;gap:14px;align-items:center">
+              <div class="grayscale" style="width:96px;height:60px;flex:none;background:repeating-linear-gradient(45deg,var(--color-neutral-200) 0 7px,var(--color-neutral-300) 7px 14px)"></div>
+              <div style="flex:1"><div style="font:800 14px var(--font-heading)">Incident Response Fundamentals</div><div style="font:400 11px var(--font-body);opacity:.6;margin:4px 0 8px">Module 3 of 6 — Containment strategy</div><div style="height:4px;background:var(--color-neutral-300)"><div style="width:48%;height:100%;background:var(--color-accent)"></div></div></div>
+              <div class="btn btn-primary">Resume</div>
+            </div>
+          </div>
+          <div style="padding:20px 24px">
+            <h6 style="margin:0 0 12px">From the Secretariat</h6>
+            <div style="border-left:2px solid var(--color-accent);padding:2px 0 2px 12px;margin-bottom:14px">
+              <div style="font:800 13.5px/1.3 var(--font-heading)">2026 accreditation cycle opens 1 September</div>
+              <div style="font:400 11.5px/1.5 var(--font-body);opacity:.65;margin-top:4px">Fellows must file two endorsements before 15 October.</div>
+            </div>
+            <h6 style="margin:0 0 10px">Active in Messages</h6>
+            <div style="font:400 12px/1.5 var(--font-body);border-bottom:1px solid var(--color-divider);padding-bottom:9px;margin-bottom:9px"><span style="font-weight:600">c/incidents-ph</span> · 41 comments<br><span style="opacity:.7">Phishing wave impersonating a government payroll portal</span></div>
+            <div style="font:400 12px/1.5 var(--font-body);border-bottom:1px solid var(--color-divider);padding-bottom:9px;margin-bottom:9px"><span style="font-weight:600">c/govrisk</span> · 18 comments<br><span style="opacity:.7">NPC circular 2026-02: what changes for breach notification</span></div>
+            <div style="font:400 12px/1.5 var(--font-body)"><span style="font-weight:600">c/careers</span> · 12 comments<br><span style="opacity:.7">Salary bands for SOC L2 in Metro Manila, mid-2026</span></div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="2b Dense directory table" data-speaker-notes="Variation: dense sortable table for admins and targeted lookup, pairs as a view toggle with the card grid." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:var(--color-accent);color:#fff;display:inline-block;padding:3px 8px">2b</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Variation — dense directory table</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1060px;height:790px;flex:none;transform:scale(1.18);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1060px;height:790px;overflow:hidden;background:var(--color-bg);display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;gap:14px;padding:13px 20px;border-bottom:2px solid var(--color-divider)">
+          <div style="font:800 15px var(--font-heading)">Members Directory</div>
+          <span style="font:400 11px var(--font-body);opacity:.55">4,218 in good standing · 612 corporate seats</span>
+          <div style="margin-left:auto;display:flex;gap:6px">
+            <div class="seg"><label class="seg-opt"><input type="radio" name="v2b">Cards</label><label class="seg-opt"><input type="radio" name="v2b" checked>Table</label></div>
+            <button class="btn btn-secondary">Export CSV</button>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;padding:10px 20px;border-bottom:1px solid var(--color-divider);align-items:center">
+          <label style="display:flex;align-items:center;gap:7px;width:280px;background:var(--color-surface);border:1px solid var(--color-divider);padding:0 9px;height:32px">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="opacity:.55"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+            <span style="font-size:12px;opacity:.5">Name, organisation, credential</span>
+          </label>
+          <span class="tag tag-accent">CHAPTER: NCR ✕</span><span class="tag tag-accent">TIER: FELLOW ✕</span>
+          <div class="btn btn-ghost" style="margin-left:auto">Clear all</div>
+        </div>
+        <div style="flex:1;overflow:hidden;padding:0 20px">
+          <table class="table">
+            <thead><tr><th style="width:26px"><input type="checkbox"></th><th>Member</th><th>Organisation</th><th>Role</th><th>Chapter</th><th>Credentials</th><th>Tier</th><th>Since</th></tr></thead>
+            <tbody>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Ma. Teresa Villanueva</td><td>National Development Bank</td><td>Chief Information Security Officer</td><td>NCR</td><td>CISSP · CISM</td><td><span class="tag tag-accent">FELLOW</span></td><td>2018</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Rodel Ang</td><td>Kalayaan Telecom</td><td>Head of Security Operations</td><td>NCR</td><td>GCIH · CISSP</td><td><span class="tag tag-accent">FELLOW</span></td><td>2019</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Joanna Reyes</td><td>Dept. of Information &amp; Communications Tech.</td><td>Director, Cybersecurity Bureau</td><td>NCR</td><td>CISA · CRISC</td><td><span class="tag tag-accent">FELLOW</span></td><td>2017</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Enrico Salvador</td><td>Visayas Power Grid</td><td>OT Security Lead</td><td>Cebu</td><td>GICSP</td><td><span class="tag tag-neutral">PROFESSIONAL</span></td><td>2021</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Katrina Bautista</td><td>Isla Fintech Holdings</td><td>DPO &amp; Head of Risk</td><td>NCR</td><td>CIPP/A · CISM</td><td><span class="tag tag-accent">FELLOW</span></td><td>2020</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Miguel Cruz</td><td>Aurora Health Network</td><td>Senior Threat Analyst</td><td>NCR</td><td>GCTI</td><td><span class="tag tag-neutral">PROFESSIONAL</span></td><td>2022</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Danilo Ocampo</td><td>Mindanao State University</td><td>Lecturer, Information Security</td><td>Davao</td><td>Security+</td><td><span class="tag tag-neutral">ASSOCIATE</span></td><td>2024</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Arlene Pascual</td><td>Bureau of Internal Revenue</td><td>IT Audit Manager</td><td>NCR</td><td>CISA</td><td><span class="tag tag-neutral">PROFESSIONAL</span></td><td>2021</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Victor Lim</td><td>Pacific Cargo Lines</td><td>Infrastructure Security Manager</td><td>Cebu</td><td>CCNP Sec</td><td><span class="tag tag-neutral">PROFESSIONAL</span></td><td>2023</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Bernadette Uy</td><td>Ilocos Cooperative Bank</td><td>Compliance Officer</td><td>Central Luzon</td><td>—</td><td><span class="tag tag-neutral">ASSOCIATE</span></td><td>2025</td></tr>
+              <tr><td><input type="checkbox"></td><td style="font-weight:600">Samuel Garcia</td><td>Metro Water Utility</td><td>SCADA Engineer</td><td>NCR</td><td>GICSP</td><td><span class="tag tag-neutral">PROFESSIONAL</span></td><td>2022</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;padding:11px 20px;border-top:2px solid var(--color-divider);font:400 11.5px var(--font-body)">
+          <span style="opacity:.6">Showing 1–11 of 4,218</span>
+          <div style="margin-left:auto;display:flex;gap:6px"><button class="btn btn-secondary">Previous</button><button class="btn btn-secondary">Next</button></div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="2c Compact feed" data-speaker-notes="Variation: compact single-line feed with inline vote pills — roughly twice the posts per screen." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:var(--color-accent);color:#fff;display:inline-block;padding:3px 8px">2c</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Variation — compact messages feed</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:900px;height:660px;flex:none;transform:scale(1.3);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:900px;height:660px;overflow:hidden;background:var(--color-bg);display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:2px solid var(--color-divider)">
+          <div style="font:800 15px var(--font-heading)">Messages</div>
+          <div class="seg"><label class="seg-opt"><input type="radio" name="s2c" checked>Hot</label><label class="seg-opt"><input type="radio" name="s2c">New</label><label class="seg-opt"><input type="radio" name="s2c">Top</label><label class="seg-opt"><input type="radio" name="s2c">Council</label></div>
+          <button class="btn btn-primary" style="margin-left:auto">New post</button>
+        </div>
+        <div style="flex:1;overflow:hidden">
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-accent);color:var(--color-bg);padding:3px 7px;min-width:42px;text-align:center">▲ 214</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Phishing wave impersonating a government payroll portal — IOCs inside</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/incidents-ph · 41 comments · 2h</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 96</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">NPC circular 2026-02: what actually changes for breach notification timelines</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/govrisk · 18 comments · 5h</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 88</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Council advisory: unpatched VPN appliance actively exploited in PH financial sector</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/advisories · 7 comments · 6h</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 74</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Salary bands for SOC L2 in Metro Manila, mid-2026 — crowdsourced sheet</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/careers · 62 comments · 8h</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 51</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Sigma rules for detecting the payroll-portal kit — sharing our ruleset</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/threat-intel · 9 comments · 11h</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 44</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Does anyone run OT segmentation audits for water utilities? Looking for a peer review</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/ot-ics · 23 comments · 14h</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 39</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Cebu chapter: informal SOC night, 12 September — who's in?</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/chapter-cebu · 15 comments · 1d</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 31</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Reading group: NIST CSF 2.0 mapped to the Data Privacy Act — week 3 notes</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/govrisk · 4 comments · 1d</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 27</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Interview loop for a first AppSec role — what should a fresh grad expect here?</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/careers · 34 comments · 2d</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid var(--color-divider)">
+            <span style="font:800 12px var(--font-heading);background:var(--color-neutral-200);padding:3px 7px;min-width:42px;text-align:center">▲ 22</span>
+            <span style="font:600 13.5px var(--font-heading);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Post-mortem template we use for tabletop exercises (Council-reviewed)</span>
+            <span style="font:400 11px var(--font-body);opacity:.55;white-space:nowrap">c/incidents-ph · 11 comments · 2d</span>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+<section data-label="2d Standing brief dashboard" data-speaker-notes="Variation: single reading-column dashboard where the Council speaks first, in a red poster band." style="background:var(--color-bg);color:var(--color-text);display:flex;flex-direction:column">
+  <div style="padding:34px 60px 0;flex:none"><div style="font:800 11px var(--font-heading);letter-spacing:.06em;background:var(--color-accent);color:#fff;display:inline-block;padding:3px 8px">2d</div><h2 style="margin:10px 0 0;font-size:32px;color:var(--color-text)">Variation — standing-brief dashboard</h2></div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;min-height:0">
+    <div style="width:1060px;height:660px;flex:none;transform:scale(1.3);box-shadow:0 3px 10px rgba(45,43,43,.16);border:1px solid rgba(32,30,29,.3)"><div class="dv-card" style="width:1060px;height:660px;overflow:hidden;background:var(--color-bg);display:flex">
+        <dc-import name="AppRail" active="dashboard" hint-size="212px,660px"></dc-import>
+        <div style="flex:1;display:flex;flex-direction:column;min-width:0">
+          <div style="background:var(--color-accent);color:var(--color-bg);padding:22px 26px">
+            <div style="font:400 9px var(--font-body);letter-spacing:.16em;text-transform:uppercase;opacity:.85">Standing advisory · 16 August 2026</div>
+            <div style="font:800 27px/1.1 var(--font-heading);letter-spacing:-.02em;margin-top:10px;max-width:640px">Unpatched VPN appliances are being exploited against Philippine financial institutions.</div>
+            <div style="display:flex;gap:8px;margin-top:14px"><button class="btn" style="background:var(--color-bg);color:var(--color-accent)">Read the advisory</button><button class="btn btn-secondary" style="border-color:rgba(243,242,242,.5);color:var(--color-bg)">Acknowledge for my organisation</button></div>
+          </div>
+          <div style="padding:18px 26px;border-bottom:1px solid var(--color-divider);display:flex;gap:28px;align-items:baseline">
+            <div><div style="font:800 22px/1 var(--font-heading)">18/24</div><div style="font:400 9px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:5px">CPE credits</div></div>
+            <div><div style="font:800 22px/1 var(--font-heading)">84</div><div style="font:400 9px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:5px">Days to renewal</div></div>
+            <div><div style="font:800 22px/1 var(--font-heading)">2</div><div style="font:400 9px var(--font-body);letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:5px">Open obligations</div></div>
+            <div style="margin-left:auto"><button class="btn btn-secondary">Renewal checklist</button></div>
+          </div>
+          <div style="flex:1;overflow:hidden;padding:18px 26px">
+            <h6 style="margin:0 0 12px">Requires your action</h6>
+            <div style="display:flex;gap:14px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid var(--color-divider)">
+              <span class="tag tag-accent">DUE 15 OCT</span>
+              <div style="flex:1"><div style="font:800 14px var(--font-heading)">File two Fellow endorsements</div><div style="font:400 11.5px var(--font-body);opacity:.6;margin-top:3px">Required for the 2026 accreditation cycle.</div></div>
+              <div class="btn btn-ghost">Open</div>
+            </div>
+            <div style="display:flex;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--color-divider)">
+              <span class="tag tag-neutral">6 CPE SHORT</span>
+              <div style="flex:1"><div style="font:800 14px var(--font-heading)">Complete one accredited course before 31 December</div><div style="font:400 11.5px var(--font-body);opacity:.6;margin-top:3px">Incident Response Fundamentals is 48% done and carries 4 credits.</div></div>
+              <div class="btn btn-ghost">Resume</div>
+            </div>
+            <h6 style="margin:20px 0 10px">This week at the Council</h6>
+            <div style="font:400 12.5px/1.7 var(--font-body)">
+              <div style="border-bottom:1px solid var(--color-divider);padding-bottom:7px;margin-bottom:7px"><strong>29 Aug</strong> · Tabletop Exercise: Ransomware in a Regional Bank — 41 seats left</div>
+              <div style="border-bottom:1px solid var(--color-divider);padding-bottom:7px;margin-bottom:7px"><strong>12 Sep</strong> · Cebu Chapter SOC Night — informal, open to Associates</div>
+              <div><strong>14–15 Oct</strong> · National Cyber Resilience Summit 2026 — you are registered</div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+  </div>
+</section>
+
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() { return { showFilterRail: true }; }
+}
+</script>
+</body>
+</html>

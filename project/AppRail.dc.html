@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<div style="width:212px;flex:none;border-right:2px solid var(--color-divider);display:flex;flex-direction:column;background:var(--color-bg)">
+  <div style="padding:14px 16px 13px;border-bottom:2px solid var(--color-divider)">
+    <div style="font:800 14px/1.06 var(--font-heading);letter-spacing:-.02em">CYBER SECURITY<br>COUNCIL<br>PHILIPPINES</div>
+    <div style="font:400 9px/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--color-accent);margin-top:8px">Member Platform</div>
+  </div>
+  <sc-for list="{{ items }}" as="i" hint-placeholder-count="9">
+    <div style="display:flex;align-items:center;gap:8px;padding:9px 16px;border-bottom:1px solid var(--color-divider);font:600 12.5px var(--font-heading);letter-spacing:-.005em;background:{{ i.bg }};color:{{ i.fg }}">
+      <span style="flex:1">{{ i.label }}</span>
+      <span style="font:400 10px var(--font-body);letter-spacing:.04em;opacity:.75">{{ i.badge }}</span>
+    </div>
+  </sc-for>
+  <div style="margin-top:auto;border-top:2px solid var(--color-divider);padding:12px 16px;display:flex;flex-direction:column;gap:8px">
+    <div style="font:400 9px var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--color-text) 55%,transparent)">Chapter</div>
+    <div style="font:600 12px var(--font-heading)">NCR — Metro Manila</div>
+    <div style="display:flex;gap:4px;margin-top:2px"><span class="tag tag-outline">PROFESSIONAL</span></div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:212,&quot;height&quot;:700},&quot;active&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;dashboard&quot;,&quot;directory&quot;,&quot;events&quot;,&quot;learning&quot;,&quot;messages&quot;,&quot;announcements&quot;,&quot;partners&quot;,&quot;about&quot;,&quot;profile&quot;],&quot;default&quot;:&quot;dashboard&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+const NAV = [
+  ["dashboard", "Dashboard", ""],
+  ["directory", "Directory", "4,218"],
+  ["events", "Events", ""],
+  ["learning", "Learning", ""],
+  ["messages", "Messages", "12"],
+  ["announcements", "Announcements", "3"],
+  ["partners", "Partners", ""],
+  ["about", "About", ""],
+  ["profile", "Profile", ""]
+];
+class Component extends DCLogic {
+  renderVals() {
+    const active = this.props.active || "dashboard";
+    return {
+      items: NAV.map(([key, label, badge]) => ({
+        label, badge,
+        bg: key === active ? "var(--color-accent)" : "transparent",
+        fg: key === active ? "var(--color-bg)" : "var(--color-text)"
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>
