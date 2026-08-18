@@ -128,17 +128,31 @@
     render(key);
   }
 
-  // Delegated navigation for the elements wireLinks marked up.
+  /**
+   * Navigate to a `#/route`. Normally the hash change drives `route()`; where
+   * the page is embedded in a frame that won't take a hash write, fall back to
+   * rendering directly so the app still works.
+   */
+  function navigate(href) {
+    var path = href.slice(1);
+    location.hash = href;
+    if ((location.hash || '').slice(1) !== path) render(PATHS[path] || 'dashboard');
+  }
+
+  // One delegated handler for both the rail's anchors and the elements
+  // wireLinks marked up.
   function follow(e) {
-    var el = e.target.closest && e.target.closest('[data-link]');
-    if (!el || e.target.closest('a')) return;
+    if (!e.target.closest) return;
+    var el = e.target.closest('a[href^="#/"], [data-link]');
+    if (!el) return;
     e.preventDefault();
-    location.hash = el.dataset.link;
+    navigate(el.dataset.link || el.getAttribute('href'));
   }
 
   document.addEventListener('click', follow);
+  // Anchors fire a click on Enter; the linkified divs don't, so route them here.
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter') follow(e);
+    if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-link]')) follow(e);
   });
 
   window.addEventListener('hashchange', route);
